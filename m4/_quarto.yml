@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: ../docs
+  render:
+    - index.qmd
+    - finding-01.qmd
+    - finding-02.qmd
+    - finding-03.qmd
+    - finding-04.qmd
+    - conclusion.qmd
+    - limitations.qmd
+    - reference.qmd
+  resources:
+    - charts/
+
+website:
+  title: "Grounded: US Domestic Flight Delay Analysis"
+  sidebar:
+    style: "docked"
+    search: false
+    contents:
+      - text: "Introduction"
+        href: index.qmd
+      - section: "Findings"
+        contents:
+          - text: "Finding 1"
+            href: finding-01.qmd
+          - text: "Finding 2"
+            href: finding-02.qmd
+          - text: "Finding 3"
+            href: finding-03.qmd
+          - text: "Finding 4"
+            href: finding-04.qmd
+      - text: "Conclusion"
+        href: conclusion.qmd
+      - text: "Project Limitations"
+        href: limitations.qmd
+      - text: "References & Sources"
+        href: reference.qmd
+
+format:
+  html:
+    theme: [cosmo]
+    toc: false

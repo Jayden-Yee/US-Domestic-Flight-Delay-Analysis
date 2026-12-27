@@ -1,0 +1,27 @@
+---
+title: "Limitations"
+---
+
+## Data Quality
+
+### Missing delay cause data
+
+All of the delay cause categories have roughly 78% missing values, making it harder for us to establish detailed patterns in causes contributing to flight delays. The causes are recorded only for flights arriving at least 15 minutes late. This restricts cause analysis to qualifying delayed flights and prevents us from explaining delays across the entire sample. Additionally, some categories contain very few recorded occurrences. For example, WeatherDelay is approximately 93.5% zeros and SecurityDelay only has one non-zero record, so weather and security delay trends cannot be reliably tracked. Therefore, conclusions about causes cannot be generalized to all flights.
+
+### Limited seasonal and yearly coverage 
+
+The dataset only includes flights from March 20 to June 20 and September 22 to December 21 of 2025. Therefore, the analysis cannot establish patterns across the entire calendar year or determine whether delay factors change between years. Conclusions about seasonal differences apply only to the sampled Spring and Autumn periods in 2025, as summer and winter periods are not fully represented. Readers should not generalize these findings to all seasons or other years. 
+
+## Ethical Dimension
+
+### Reporting bias in airline data
+
+According to the BTS documentation, reporting carriers are required to (or voluntarily) report on-time data for flights they operate. This creates a potential reporting bias because carriers that are not required to report data may submit data selectively, possibly reporting only on-time or early flights to present better operational performance. Although this condition applies only to carriers that make up less than 0.5% of scheduled domestic passenger service, their selectively reported data could still affect the completeness of the dataset. Therefore, this analysis cannot claim to represent the performance of every US domestic carrier equally.  
+
+### Oversimplification of delay causes
+
+The dataset categorizes delays into broad factors, including carrier, late aircraft, NAS, security and weather delays. However, these categories do not capture every individual circumstance surrounding a delay, such as the specific events affecting passengers, airport conditions or exceptional incidents. Therefore, this analysis cannot fully explain the circumstances behind every delay or determine the responsibility for each disruption. Readers should not assume that the dataset provides a fully unbiased picture of all airline delay causes. 
+
+
+[References and sources](reference.qmd)
+

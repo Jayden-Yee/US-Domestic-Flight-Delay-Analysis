@@ -1,0 +1,21 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Quarto's cache folder (docs/ is NOT ignored, because your website is published from it)
+/.quarto/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large data files go here if they're over 50 MB (describe how to get them in data/README.md)
+# data/your_large_file.csv
+
+**/*.quarto_ipynb

@@ -1,0 +1,59 @@
+---
+title: "Finding 1: Extreme Departure Delay Days Concentrate in Mid-Spring but Occur Twice as Often Throughout Autumn, Spiking in Late Autumn"
+---
+
+People travel at different seasons and times of the year, but departure delay, especially days of extreme delay, may vary significantly throughout. This chapter explores 
+
+> **How does departure delay change over time across the shoulder seasons, and how do the frequency and timing of extreme delays compare between them?**  
+ 
+The findings from this chapter will help frequent US domestic travelers identify which seasons and time periods carry the highest disruption risk when scheduling flights, and better understand temporal patterns of departure delay.
+
+<div id="chart1"></div>
+*Figure 1: For n = 3956 of 4000 flights (44 flights removed for missing departure delay), the average departure delay fluctuates relatively randomly across days since the start of the season for both autumn and spring, with spikes in the average departure delay happening occasionally. The extreme spikes in the average departure delay surpass ~35 minutes (top 5% of combined daily average departure delays from the data), which is more than double the seasonal average (~12.2 min for Autumn, ~13.6 min for Spring), with Autumn having double the number of these spikes compared to Spring (10 vs 5).*
+
+This chart shows travelers that everyday delay variability is unpredictable regardless of whether they fly in Spring or Autumn, making broad seasonal avoidance ineffective for the shoulder seasons, as seen from the relatively random fluctuations in departure delay. However, Autumn's doubled frequency of severe delay spikes compared to Spring means that travelers face greater extreme disruption risk in Autumn and should allow extra itinerary buffer when booking Autumn travel than they would in Spring.
+
+<div id="chart2"></div>
+*Figure 2: For n = 3913 of 4000 flights (removing flights with missing departure delay and flights 13 weeks since season start due to imbalance in the number of weeks in each season), there is an 8-day period in mid-Spring (May 1 - May 8) and late-Autumn (Nov 30 - Dec 7), where 4 of the 8 days had an average departure delay that spiked above the top 5% threshold, the highest concentration of extreme delays for each season. Outside those periods, days with extreme departure delays appear across 5 additional weeks throughout Autumn versus just 1 additional week in Spring.*
+
+This chart extended the first by diving deeper into the extreme departure delays of each season by grouping extreme-delay days by week to reveal how disruption risk is distributed across each shoulder season. For travelers, this means almost any week in Autumn carries a tangible risk of severe delays with the highest danger in late Autumn, whereas many weeks in Spring are comparatively reliable outside a single concentrated high-risk period in mid-Spring. Since this analysis reflects only 2025 flight data, travelers should treat these patterns as directional guidelines rather than fixed annual rules.
+
+## Departure delay by time, season, and distance flown
+While these charts explored how departure delay is correlated throughout and across the shoulder seasons, in addition to examining significant departure delay spikes and the time periods for which they occur most frequently, readers may also be interested in other temporal attributes and may only care about specific seasons/periods they fly most often. Therefore, the upcoming dashboard extends this chapter's findings by providing the readers with the freedom to explore and focus on specific temporal attributes by incorporating day of the week and hour of day, in addition to interactivity for all time components implemented. Additionally, the daily distance flown and its relationship with departure delay was also added, so users can explore how temporal attributes affect the relationship before they dive into the next chapter on duration and distance.
+
+<div id="dashboard"></div>
+
+### Significance
+Travelers often want to evaluate delay risk during specific seasons, days of the week, or times of day they fly most often, such as night and weekend flights. This dashboard enables them to do that by giving readers the control to filter departure delays by any season, day of the week, time of day, or date range that are most important to them, and bridges directly to chapter 2, giving them a sneak-peek by incorporting the next chapter's distance attribute in the reader's exploration.
+ 
+### How to use the dashboard
+
+The dashboard allows you to filter/highlight departure delays by selecting time ranges, days of the week, times of the day, and season, bridging to Chapter 2's flight distance attribute to show how temporal patterns interact with one another and with daily average flight distance.
+
+1. **Drag a rectangle on the line chart** to select time ranges that filters flights in the bar chart and polar bar chart and highlights flight days in the range in the scatterplot.
+2. **Click one or more bars in the bar chart** to select one or more days of the week that filters flights in the polar bar chart and highlights flight days within the selected days of the week in the scatterplot.
+3. **Click one or more slices in the polar bar chart** to select one or more times of the day separated by the four quadrants that filters flight in the bar chart and scatterplot.
+4. **Click a radio button** to select seasons to focus on and filters flights in all four charts. 
+
+## Takeaway
+This chapter examined how time and season was associated with departure delay, especially significant departure delay spikes. The findings show that while there are no gradual temporal/seasonal trends in the daily average departure delay, there are episodic spikes that are more than double the length of the seasonal averages with autumn having double the number of these spikes spread throughout the season compared to spring. There is also a high concentration of these spikes encompassing 4 of an 8 day period in mid-Spring (May 1 - May 8) and late-Autumn (Nov 30 - Dec 7). 
+
+Travelers should focus on managing risk by building extra buffer time into Autumn itineraries and flights scheduled during mid-Spring or late-Autumn surge windows. However, because this analysis reflects only 2025 flight data, travelers should treat these patterns as directional benchmarks for managing disruption risk rather than fixed year-over-year rules.
+
+The previous chapter (Chapter 4) on disruption and delay causes found that carrier and late-aircraft delays account for most delay-cause minutes throughout all Spring and Autumn months, which connects to this chapter by explaining why the flight delays happen, showing that the extreme spikes are most likely attributed to carrier and late-aircraft delays rather than weather. Chapter 4 further broke down delay causes by temporal attributes, such as month and day of the month, in the dashboard, extending this chapter by allowing readers to pinpoint delay causes for specific time periods. While this chapter shows how departure delay varies across time and season and establishes when extreme spikes occur, the next chapter (Chapter 2) on duration and distance shifts to what flight attributes amplify them, diving deeper by examining the impact of flight distances and routes on flight delay to connect to these high-delay days.
+
+```{ojs}
+//| echo: false
+//| output: false
+martiniEmbed = require("vega-embed@6.24.0")
+
+chart1Spec = FileAttachment("charts/chapter1_chart1.json").json()
+chart2Spec = FileAttachment("charts/chapter1_chart2.json").json()
+dashboardSpec = FileAttachment("charts/chapter1_dashboard.json").json()
+
+chart1 = martiniEmbed(document.querySelector("#chart1"), chart1Spec, {renderer: "svg", actions: false})
+chart2 = martiniEmbed(document.querySelector("#chart2"), chart2Spec, {renderer: "svg", actions: false})
+dashboard = martiniEmbed(document.querySelector("#dashboard"), dashboardSpec, {renderer: "svg", actions: false})
+```
+
+[Introduction](index.qmd)&nbsp;·&nbsp;[Continue to Finding 2](finding-02.qmd)&nbsp;·&nbsp;[Jump to Finding 4](finding-04.qmd)

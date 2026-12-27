@@ -1,0 +1,44 @@
+---
+title: "References"
+---
+
+### Dataset
+
+This project uses a dataset hosted on Kaggle, originally sourced from the official US Bureau of Transportation Statistics (BTS) Reporting Carrier On-Time Performance Database.
+
+**Dataset:** [US Flight Delays 2025 (BTS On-Time Performance)](https://www.kaggle.com/datasets/a7madmostafa/us-flight-delays-2025-bts-on-time-performance) <br>
+**Accessed on:** Oct 1, 2026 <br>
+**License:** Creative Commons Zero (CC0): Public Domain <br>
+**Original Source:** [US Bureau of Transportation Statistics (BTS)](https://transtats.bts.gov/Fields.asp?gnoyr_VQ=FGJ
+)
+
+### Tools used
+
+- Gemini<br>
+- Claude<br>
+- Python (Altair, Panda, Math, SweetViz, NumPy)<br>
+- R (Tidyverse)<br>
+- Quarto<br>
+- Positron<br>
+- VS Code<br>
+- Jupyter Notebook<br>
+- GitHub<br>
+- Git<br>
+
+### Contributions
+
+Jayden Y<br>
+
+- Responsible for Chapter 1 and contributed to the group portion<br>
+
+Jayden L<br>
+
+- Responsible for Chapter 2 and contributed to the group portion<br>
+
+Harvest<br>
+
+- Responsible for Chapter 3 and contributed to the group portion<br>
+
+Justin<br>
+
+- Responsible for Chapter 4 and contributed to the group portion

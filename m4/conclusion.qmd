@@ -1,0 +1,7 @@
+---
+title: "Conclusion"
+--- 
+
+In summary, we found that autumn flights, short to medium distance flights (<1,400 miles), and low-cost flights are associated with more frequent and longer US domestic flight delays during the shoulder seasons, with carrier-related and late-aircraft delays accounting for the largest share.
+
+[Limitations](limitations.qmd)

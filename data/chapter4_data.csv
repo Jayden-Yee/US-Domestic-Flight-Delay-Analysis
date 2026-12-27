@@ -1,0 +1,961 @@
+Month,DayofMonth,DayofWeekName,SampledFlights,Cause,Minutes,TimeGrouping,MonthName,CauseLabel
+3,20.0,Thursday,18,CarrierDelay,29.0,Day of Month,March,Carrier
+3,21.0,Friday,17,CarrierDelay,47.0,Day of Month,March,Carrier
+3,22.0,Saturday,15,CarrierDelay,8.0,Day of Month,March,Carrier
+3,23.0,Sunday,23,CarrierDelay,96.0,Day of Month,March,Carrier
+3,24.0,Monday,23,CarrierDelay,257.0,Day of Month,March,Carrier
+3,25.0,Tuesday,19,CarrierDelay,30.0,Day of Month,March,Carrier
+3,26.0,Wednesday,18,CarrierDelay,79.0,Day of Month,March,Carrier
+3,27.0,Thursday,19,CarrierDelay,0.0,Day of Month,March,Carrier
+3,28.0,Friday,26,CarrierDelay,37.0,Day of Month,March,Carrier
+3,29.0,Saturday,20,CarrierDelay,167.0,Day of Month,March,Carrier
+3,30.0,Sunday,14,CarrierDelay,16.0,Day of Month,March,Carrier
+3,31.0,Monday,23,CarrierDelay,226.0,Day of Month,March,Carrier
+4,1.0,Tuesday,24,CarrierDelay,302.0,Day of Month,April,Carrier
+4,2.0,Wednesday,27,CarrierDelay,194.0,Day of Month,April,Carrier
+4,3.0,Thursday,25,CarrierDelay,56.0,Day of Month,April,Carrier
+4,4.0,Friday,23,CarrierDelay,284.0,Day of Month,April,Carrier
+4,5.0,Saturday,11,CarrierDelay,0.0,Day of Month,April,Carrier
+4,6.0,Sunday,30,CarrierDelay,0.0,Day of Month,April,Carrier
+4,7.0,Monday,14,CarrierDelay,18.0,Day of Month,April,Carrier
+4,8.0,Tuesday,19,CarrierDelay,34.0,Day of Month,April,Carrier
+4,9.0,Wednesday,22,CarrierDelay,15.0,Day of Month,April,Carrier
+4,10.0,Thursday,17,CarrierDelay,16.0,Day of Month,April,Carrier
+4,11.0,Friday,30,CarrierDelay,102.0,Day of Month,April,Carrier
+4,12.0,Saturday,23,CarrierDelay,15.0,Day of Month,April,Carrier
+4,13.0,Sunday,25,CarrierDelay,0.0,Day of Month,April,Carrier
+4,14.0,Monday,25,CarrierDelay,2.0,Day of Month,April,Carrier
+4,15.0,Tuesday,28,CarrierDelay,38.0,Day of Month,April,Carrier
+4,16.0,Wednesday,22,CarrierDelay,16.0,Day of Month,April,Carrier
+4,17.0,Thursday,19,CarrierDelay,60.0,Day of Month,April,Carrier
+4,18.0,Friday,23,CarrierDelay,123.0,Day of Month,April,Carrier
+4,19.0,Saturday,16,CarrierDelay,172.0,Day of Month,April,Carrier
+4,20.0,Sunday,17,CarrierDelay,15.0,Day of Month,April,Carrier
+4,21.0,Monday,23,CarrierDelay,8.0,Day of Month,April,Carrier
+4,22.0,Tuesday,19,CarrierDelay,24.0,Day of Month,April,Carrier
+4,23.0,Wednesday,24,CarrierDelay,191.0,Day of Month,April,Carrier
+4,24.0,Thursday,22,CarrierDelay,92.0,Day of Month,April,Carrier
+4,25.0,Friday,26,CarrierDelay,44.0,Day of Month,April,Carrier
+4,26.0,Saturday,14,CarrierDelay,13.0,Day of Month,April,Carrier
+4,27.0,Sunday,15,CarrierDelay,19.0,Day of Month,April,Carrier
+4,28.0,Monday,28,CarrierDelay,38.0,Day of Month,April,Carrier
+4,29.0,Tuesday,17,CarrierDelay,0.0,Day of Month,April,Carrier
+4,30.0,Wednesday,16,CarrierDelay,45.0,Day of Month,April,Carrier
+5,1.0,Thursday,32,CarrierDelay,950.0,Day of Month,May,Carrier
+5,2.0,Friday,24,CarrierDelay,5.0,Day of Month,May,Carrier
+5,3.0,Saturday,25,CarrierDelay,0.0,Day of Month,May,Carrier
+5,4.0,Sunday,17,CarrierDelay,16.0,Day of Month,May,Carrier
+5,5.0,Monday,19,CarrierDelay,531.0,Day of Month,May,Carrier
+5,6.0,Tuesday,20,CarrierDelay,24.0,Day of Month,May,Carrier
+5,7.0,Wednesday,20,CarrierDelay,656.0,Day of Month,May,Carrier
+5,8.0,Thursday,29,CarrierDelay,1160.0,Day of Month,May,Carrier
+5,9.0,Friday,21,CarrierDelay,329.0,Day of Month,May,Carrier
+5,10.0,Saturday,17,CarrierDelay,0.0,Day of Month,May,Carrier
+5,11.0,Sunday,26,CarrierDelay,11.0,Day of Month,May,Carrier
+5,12.0,Monday,26,CarrierDelay,84.0,Day of Month,May,Carrier
+5,13.0,Tuesday,13,CarrierDelay,0.0,Day of Month,May,Carrier
+5,14.0,Wednesday,21,CarrierDelay,75.0,Day of Month,May,Carrier
+5,15.0,Thursday,15,CarrierDelay,44.0,Day of Month,May,Carrier
+5,16.0,Friday,21,CarrierDelay,427.0,Day of Month,May,Carrier
+5,17.0,Saturday,17,CarrierDelay,68.0,Day of Month,May,Carrier
+5,18.0,Sunday,25,CarrierDelay,50.0,Day of Month,May,Carrier
+5,19.0,Monday,28,CarrierDelay,205.0,Day of Month,May,Carrier
+5,20.0,Tuesday,26,CarrierDelay,163.0,Day of Month,May,Carrier
+5,21.0,Wednesday,17,CarrierDelay,0.0,Day of Month,May,Carrier
+5,22.0,Thursday,20,CarrierDelay,118.0,Day of Month,May,Carrier
+5,23.0,Friday,27,CarrierDelay,3.0,Day of Month,May,Carrier
+5,24.0,Saturday,16,CarrierDelay,0.0,Day of Month,May,Carrier
+5,25.0,Sunday,20,CarrierDelay,16.0,Day of Month,May,Carrier
+5,26.0,Monday,26,CarrierDelay,567.0,Day of Month,May,Carrier
+5,27.0,Tuesday,14,CarrierDelay,161.0,Day of Month,May,Carrier
+5,28.0,Wednesday,23,CarrierDelay,33.0,Day of Month,May,Carrier
+5,29.0,Thursday,31,CarrierDelay,346.0,Day of Month,May,Carrier
+5,30.0,Friday,29,CarrierDelay,30.0,Day of Month,May,Carrier
+5,31.0,Saturday,21,CarrierDelay,47.0,Day of Month,May,Carrier
+6,1.0,Sunday,21,CarrierDelay,583.0,Day of Month,June,Carrier
+6,2.0,Monday,14,CarrierDelay,6.0,Day of Month,June,Carrier
+6,3.0,Tuesday,15,CarrierDelay,27.0,Day of Month,June,Carrier
+6,4.0,Wednesday,21,CarrierDelay,29.0,Day of Month,June,Carrier
+6,5.0,Thursday,24,CarrierDelay,16.0,Day of Month,June,Carrier
+6,6.0,Friday,25,CarrierDelay,78.0,Day of Month,June,Carrier
+6,7.0,Saturday,24,CarrierDelay,0.0,Day of Month,June,Carrier
+6,8.0,Sunday,24,CarrierDelay,86.0,Day of Month,June,Carrier
+6,9.0,Monday,16,CarrierDelay,162.0,Day of Month,June,Carrier
+6,10.0,Tuesday,23,CarrierDelay,186.0,Day of Month,June,Carrier
+6,11.0,Wednesday,23,CarrierDelay,193.0,Day of Month,June,Carrier
+6,12.0,Thursday,32,CarrierDelay,129.0,Day of Month,June,Carrier
+6,13.0,Friday,28,CarrierDelay,75.0,Day of Month,June,Carrier
+6,14.0,Saturday,18,CarrierDelay,42.0,Day of Month,June,Carrier
+6,15.0,Sunday,22,CarrierDelay,51.0,Day of Month,June,Carrier
+6,16.0,Monday,17,CarrierDelay,298.0,Day of Month,June,Carrier
+6,17.0,Tuesday,22,CarrierDelay,183.0,Day of Month,June,Carrier
+6,18.0,Wednesday,22,CarrierDelay,228.0,Day of Month,June,Carrier
+6,19.0,Thursday,21,CarrierDelay,331.0,Day of Month,June,Carrier
+6,20.0,Friday,23,CarrierDelay,171.0,Day of Month,June,Carrier
+9,22.0,Monday,27,CarrierDelay,27.0,Day of Month,September,Carrier
+9,23.0,Tuesday,19,CarrierDelay,0.0,Day of Month,September,Carrier
+9,24.0,Wednesday,17,CarrierDelay,11.0,Day of Month,September,Carrier
+9,25.0,Thursday,15,CarrierDelay,18.0,Day of Month,September,Carrier
+9,26.0,Friday,27,CarrierDelay,110.0,Day of Month,September,Carrier
+9,27.0,Saturday,15,CarrierDelay,0.0,Day of Month,September,Carrier
+9,28.0,Sunday,18,CarrierDelay,10.0,Day of Month,September,Carrier
+9,29.0,Monday,23,CarrierDelay,33.0,Day of Month,September,Carrier
+9,30.0,Tuesday,16,CarrierDelay,0.0,Day of Month,September,Carrier
+10,1.0,Wednesday,19,CarrierDelay,78.0,Day of Month,October,Carrier
+10,2.0,Thursday,22,CarrierDelay,30.0,Day of Month,October,Carrier
+10,3.0,Friday,23,CarrierDelay,0.0,Day of Month,October,Carrier
+10,4.0,Saturday,16,CarrierDelay,16.0,Day of Month,October,Carrier
+10,5.0,Sunday,27,CarrierDelay,5.0,Day of Month,October,Carrier
+10,6.0,Monday,27,CarrierDelay,199.0,Day of Month,October,Carrier
+10,7.0,Tuesday,17,CarrierDelay,136.0,Day of Month,October,Carrier
+10,8.0,Wednesday,22,CarrierDelay,116.0,Day of Month,October,Carrier
+10,9.0,Thursday,20,CarrierDelay,300.0,Day of Month,October,Carrier
+10,10.0,Friday,19,CarrierDelay,933.0,Day of Month,October,Carrier
+10,11.0,Saturday,29,CarrierDelay,0.0,Day of Month,October,Carrier
+10,12.0,Sunday,25,CarrierDelay,42.0,Day of Month,October,Carrier
+10,13.0,Monday,41,CarrierDelay,323.0,Day of Month,October,Carrier
+10,14.0,Tuesday,13,CarrierDelay,17.0,Day of Month,October,Carrier
+10,15.0,Wednesday,28,CarrierDelay,77.0,Day of Month,October,Carrier
+10,16.0,Thursday,28,CarrierDelay,20.0,Day of Month,October,Carrier
+10,17.0,Friday,25,CarrierDelay,12.0,Day of Month,October,Carrier
+10,18.0,Saturday,23,CarrierDelay,1.0,Day of Month,October,Carrier
+10,19.0,Sunday,24,CarrierDelay,96.0,Day of Month,October,Carrier
+10,20.0,Monday,28,CarrierDelay,98.0,Day of Month,October,Carrier
+10,21.0,Tuesday,22,CarrierDelay,145.0,Day of Month,October,Carrier
+10,22.0,Wednesday,15,CarrierDelay,29.0,Day of Month,October,Carrier
+10,23.0,Thursday,21,CarrierDelay,4.0,Day of Month,October,Carrier
+10,24.0,Friday,22,CarrierDelay,73.0,Day of Month,October,Carrier
+10,25.0,Saturday,18,CarrierDelay,26.0,Day of Month,October,Carrier
+10,26.0,Sunday,27,CarrierDelay,456.0,Day of Month,October,Carrier
+10,27.0,Monday,26,CarrierDelay,181.0,Day of Month,October,Carrier
+10,28.0,Tuesday,23,CarrierDelay,73.0,Day of Month,October,Carrier
+10,29.0,Wednesday,13,CarrierDelay,0.0,Day of Month,October,Carrier
+10,30.0,Thursday,21,CarrierDelay,55.0,Day of Month,October,Carrier
+10,31.0,Friday,19,CarrierDelay,102.0,Day of Month,October,Carrier
+11,1.0,Saturday,23,CarrierDelay,8.0,Day of Month,November,Carrier
+11,2.0,Sunday,26,CarrierDelay,41.0,Day of Month,November,Carrier
+11,3.0,Monday,19,CarrierDelay,0.0,Day of Month,November,Carrier
+11,4.0,Tuesday,26,CarrierDelay,5.0,Day of Month,November,Carrier
+11,5.0,Wednesday,18,CarrierDelay,120.0,Day of Month,November,Carrier
+11,6.0,Thursday,25,CarrierDelay,29.0,Day of Month,November,Carrier
+11,7.0,Friday,14,CarrierDelay,689.0,Day of Month,November,Carrier
+11,8.0,Saturday,16,CarrierDelay,0.0,Day of Month,November,Carrier
+11,9.0,Sunday,21,CarrierDelay,113.0,Day of Month,November,Carrier
+11,10.0,Monday,18,CarrierDelay,163.0,Day of Month,November,Carrier
+11,11.0,Tuesday,17,CarrierDelay,78.0,Day of Month,November,Carrier
+11,12.0,Wednesday,18,CarrierDelay,284.0,Day of Month,November,Carrier
+11,13.0,Thursday,19,CarrierDelay,0.0,Day of Month,November,Carrier
+11,14.0,Friday,19,CarrierDelay,0.0,Day of Month,November,Carrier
+11,15.0,Saturday,18,CarrierDelay,0.0,Day of Month,November,Carrier
+11,16.0,Sunday,29,CarrierDelay,111.0,Day of Month,November,Carrier
+11,17.0,Monday,20,CarrierDelay,0.0,Day of Month,November,Carrier
+11,18.0,Tuesday,23,CarrierDelay,21.0,Day of Month,November,Carrier
+11,19.0,Wednesday,20,CarrierDelay,0.0,Day of Month,November,Carrier
+11,20.0,Thursday,27,CarrierDelay,9.0,Day of Month,November,Carrier
+11,21.0,Friday,19,CarrierDelay,20.0,Day of Month,November,Carrier
+11,22.0,Saturday,30,CarrierDelay,7.0,Day of Month,November,Carrier
+11,23.0,Sunday,30,CarrierDelay,80.0,Day of Month,November,Carrier
+11,24.0,Monday,25,CarrierDelay,17.0,Day of Month,November,Carrier
+11,25.0,Tuesday,28,CarrierDelay,266.0,Day of Month,November,Carrier
+11,26.0,Wednesday,35,CarrierDelay,276.0,Day of Month,November,Carrier
+11,27.0,Thursday,10,CarrierDelay,18.0,Day of Month,November,Carrier
+11,28.0,Friday,22,CarrierDelay,166.0,Day of Month,November,Carrier
+11,29.0,Saturday,10,CarrierDelay,46.0,Day of Month,November,Carrier
+11,30.0,Sunday,33,CarrierDelay,524.0,Day of Month,November,Carrier
+12,1.0,Monday,25,CarrierDelay,84.0,Day of Month,December,Carrier
+12,2.0,Tuesday,24,CarrierDelay,1032.0,Day of Month,December,Carrier
+12,3.0,Wednesday,26,CarrierDelay,48.0,Day of Month,December,Carrier
+12,4.0,Thursday,14,CarrierDelay,51.0,Day of Month,December,Carrier
+12,5.0,Friday,20,CarrierDelay,361.0,Day of Month,December,Carrier
+12,6.0,Saturday,19,CarrierDelay,22.0,Day of Month,December,Carrier
+12,7.0,Sunday,36,CarrierDelay,405.0,Day of Month,December,Carrier
+12,8.0,Monday,23,CarrierDelay,13.0,Day of Month,December,Carrier
+12,9.0,Tuesday,13,CarrierDelay,0.0,Day of Month,December,Carrier
+12,10.0,Wednesday,21,CarrierDelay,70.0,Day of Month,December,Carrier
+12,11.0,Thursday,22,CarrierDelay,15.0,Day of Month,December,Carrier
+12,12.0,Friday,24,CarrierDelay,5.0,Day of Month,December,Carrier
+12,13.0,Saturday,16,CarrierDelay,10.0,Day of Month,December,Carrier
+12,14.0,Sunday,18,CarrierDelay,5.0,Day of Month,December,Carrier
+12,15.0,Monday,27,CarrierDelay,145.0,Day of Month,December,Carrier
+12,16.0,Tuesday,20,CarrierDelay,0.0,Day of Month,December,Carrier
+12,17.0,Wednesday,27,CarrierDelay,306.0,Day of Month,December,Carrier
+12,18.0,Thursday,16,CarrierDelay,52.0,Day of Month,December,Carrier
+12,19.0,Friday,24,CarrierDelay,466.0,Day of Month,December,Carrier
+12,20.0,Saturday,19,CarrierDelay,193.0,Day of Month,December,Carrier
+12,21.0,Sunday,28,CarrierDelay,157.0,Day of Month,December,Carrier
+3,20.0,Thursday,18,WeatherDelay,103.0,Day of Month,March,Weather
+3,21.0,Friday,17,WeatherDelay,0.0,Day of Month,March,Weather
+3,22.0,Saturday,15,WeatherDelay,0.0,Day of Month,March,Weather
+3,23.0,Sunday,23,WeatherDelay,0.0,Day of Month,March,Weather
+3,24.0,Monday,23,WeatherDelay,0.0,Day of Month,March,Weather
+3,25.0,Tuesday,19,WeatherDelay,0.0,Day of Month,March,Weather
+3,26.0,Wednesday,18,WeatherDelay,0.0,Day of Month,March,Weather
+3,27.0,Thursday,19,WeatherDelay,0.0,Day of Month,March,Weather
+3,28.0,Friday,26,WeatherDelay,0.0,Day of Month,March,Weather
+3,29.0,Saturday,20,WeatherDelay,0.0,Day of Month,March,Weather
+3,30.0,Sunday,14,WeatherDelay,0.0,Day of Month,March,Weather
+3,31.0,Monday,23,WeatherDelay,0.0,Day of Month,March,Weather
+4,1.0,Tuesday,24,WeatherDelay,0.0,Day of Month,April,Weather
+4,2.0,Wednesday,27,WeatherDelay,62.0,Day of Month,April,Weather
+4,3.0,Thursday,25,WeatherDelay,0.0,Day of Month,April,Weather
+4,4.0,Friday,23,WeatherDelay,0.0,Day of Month,April,Weather
+4,5.0,Saturday,11,WeatherDelay,0.0,Day of Month,April,Weather
+4,6.0,Sunday,30,WeatherDelay,126.0,Day of Month,April,Weather
+4,7.0,Monday,14,WeatherDelay,0.0,Day of Month,April,Weather
+4,8.0,Tuesday,19,WeatherDelay,17.0,Day of Month,April,Weather
+4,9.0,Wednesday,22,WeatherDelay,0.0,Day of Month,April,Weather
+4,10.0,Thursday,17,WeatherDelay,0.0,Day of Month,April,Weather
+4,11.0,Friday,30,WeatherDelay,0.0,Day of Month,April,Weather
+4,12.0,Saturday,23,WeatherDelay,0.0,Day of Month,April,Weather
+4,13.0,Sunday,25,WeatherDelay,0.0,Day of Month,April,Weather
+4,14.0,Monday,25,WeatherDelay,0.0,Day of Month,April,Weather
+4,15.0,Tuesday,28,WeatherDelay,0.0,Day of Month,April,Weather
+4,16.0,Wednesday,22,WeatherDelay,0.0,Day of Month,April,Weather
+4,17.0,Thursday,19,WeatherDelay,0.0,Day of Month,April,Weather
+4,18.0,Friday,23,WeatherDelay,0.0,Day of Month,April,Weather
+4,19.0,Saturday,16,WeatherDelay,0.0,Day of Month,April,Weather
+4,20.0,Sunday,17,WeatherDelay,0.0,Day of Month,April,Weather
+4,21.0,Monday,23,WeatherDelay,0.0,Day of Month,April,Weather
+4,22.0,Tuesday,19,WeatherDelay,0.0,Day of Month,April,Weather
+4,23.0,Wednesday,24,WeatherDelay,0.0,Day of Month,April,Weather
+4,24.0,Thursday,22,WeatherDelay,3.0,Day of Month,April,Weather
+4,25.0,Friday,26,WeatherDelay,0.0,Day of Month,April,Weather
+4,26.0,Saturday,14,WeatherDelay,0.0,Day of Month,April,Weather
+4,27.0,Sunday,15,WeatherDelay,0.0,Day of Month,April,Weather
+4,28.0,Monday,28,WeatherDelay,0.0,Day of Month,April,Weather
+4,29.0,Tuesday,17,WeatherDelay,0.0,Day of Month,April,Weather
+4,30.0,Wednesday,16,WeatherDelay,14.0,Day of Month,April,Weather
+5,1.0,Thursday,32,WeatherDelay,0.0,Day of Month,May,Weather
+5,2.0,Friday,24,WeatherDelay,40.0,Day of Month,May,Weather
+5,3.0,Saturday,25,WeatherDelay,0.0,Day of Month,May,Weather
+5,4.0,Sunday,17,WeatherDelay,29.0,Day of Month,May,Weather
+5,5.0,Monday,19,WeatherDelay,0.0,Day of Month,May,Weather
+5,6.0,Tuesday,20,WeatherDelay,11.0,Day of Month,May,Weather
+5,7.0,Wednesday,20,WeatherDelay,0.0,Day of Month,May,Weather
+5,8.0,Thursday,29,WeatherDelay,0.0,Day of Month,May,Weather
+5,9.0,Friday,21,WeatherDelay,0.0,Day of Month,May,Weather
+5,10.0,Saturday,17,WeatherDelay,0.0,Day of Month,May,Weather
+5,11.0,Sunday,26,WeatherDelay,0.0,Day of Month,May,Weather
+5,12.0,Monday,26,WeatherDelay,0.0,Day of Month,May,Weather
+5,13.0,Tuesday,13,WeatherDelay,0.0,Day of Month,May,Weather
+5,14.0,Wednesday,21,WeatherDelay,0.0,Day of Month,May,Weather
+5,15.0,Thursday,15,WeatherDelay,0.0,Day of Month,May,Weather
+5,16.0,Friday,21,WeatherDelay,0.0,Day of Month,May,Weather
+5,17.0,Saturday,17,WeatherDelay,0.0,Day of Month,May,Weather
+5,18.0,Sunday,25,WeatherDelay,0.0,Day of Month,May,Weather
+5,19.0,Monday,28,WeatherDelay,0.0,Day of Month,May,Weather
+5,20.0,Tuesday,26,WeatherDelay,153.0,Day of Month,May,Weather
+5,21.0,Wednesday,17,WeatherDelay,2.0,Day of Month,May,Weather
+5,22.0,Thursday,20,WeatherDelay,2.0,Day of Month,May,Weather
+5,23.0,Friday,27,WeatherDelay,0.0,Day of Month,May,Weather
+5,24.0,Saturday,16,WeatherDelay,0.0,Day of Month,May,Weather
+5,25.0,Sunday,20,WeatherDelay,0.0,Day of Month,May,Weather
+5,26.0,Monday,26,WeatherDelay,0.0,Day of Month,May,Weather
+5,27.0,Tuesday,14,WeatherDelay,183.0,Day of Month,May,Weather
+5,28.0,Wednesday,23,WeatherDelay,0.0,Day of Month,May,Weather
+5,29.0,Thursday,31,WeatherDelay,90.0,Day of Month,May,Weather
+5,30.0,Friday,29,WeatherDelay,93.0,Day of Month,May,Weather
+5,31.0,Saturday,21,WeatherDelay,0.0,Day of Month,May,Weather
+6,1.0,Sunday,21,WeatherDelay,32.0,Day of Month,June,Weather
+6,2.0,Monday,14,WeatherDelay,0.0,Day of Month,June,Weather
+6,3.0,Tuesday,15,WeatherDelay,0.0,Day of Month,June,Weather
+6,4.0,Wednesday,21,WeatherDelay,0.0,Day of Month,June,Weather
+6,5.0,Thursday,24,WeatherDelay,33.0,Day of Month,June,Weather
+6,6.0,Friday,25,WeatherDelay,0.0,Day of Month,June,Weather
+6,7.0,Saturday,24,WeatherDelay,17.0,Day of Month,June,Weather
+6,8.0,Sunday,24,WeatherDelay,0.0,Day of Month,June,Weather
+6,9.0,Monday,16,WeatherDelay,154.0,Day of Month,June,Weather
+6,10.0,Tuesday,23,WeatherDelay,0.0,Day of Month,June,Weather
+6,11.0,Wednesday,23,WeatherDelay,0.0,Day of Month,June,Weather
+6,12.0,Thursday,32,WeatherDelay,75.0,Day of Month,June,Weather
+6,13.0,Friday,28,WeatherDelay,47.0,Day of Month,June,Weather
+6,14.0,Saturday,18,WeatherDelay,0.0,Day of Month,June,Weather
+6,15.0,Sunday,22,WeatherDelay,7.0,Day of Month,June,Weather
+6,16.0,Monday,17,WeatherDelay,0.0,Day of Month,June,Weather
+6,17.0,Tuesday,22,WeatherDelay,71.0,Day of Month,June,Weather
+6,18.0,Wednesday,22,WeatherDelay,0.0,Day of Month,June,Weather
+6,19.0,Thursday,21,WeatherDelay,3.0,Day of Month,June,Weather
+6,20.0,Friday,23,WeatherDelay,44.0,Day of Month,June,Weather
+9,22.0,Monday,27,WeatherDelay,6.0,Day of Month,September,Weather
+9,23.0,Tuesday,19,WeatherDelay,0.0,Day of Month,September,Weather
+9,24.0,Wednesday,17,WeatherDelay,8.0,Day of Month,September,Weather
+9,25.0,Thursday,15,WeatherDelay,0.0,Day of Month,September,Weather
+9,26.0,Friday,27,WeatherDelay,0.0,Day of Month,September,Weather
+9,27.0,Saturday,15,WeatherDelay,0.0,Day of Month,September,Weather
+9,28.0,Sunday,18,WeatherDelay,0.0,Day of Month,September,Weather
+9,29.0,Monday,23,WeatherDelay,54.0,Day of Month,September,Weather
+9,30.0,Tuesday,16,WeatherDelay,0.0,Day of Month,September,Weather
+10,1.0,Wednesday,19,WeatherDelay,0.0,Day of Month,October,Weather
+10,2.0,Thursday,22,WeatherDelay,0.0,Day of Month,October,Weather
+10,3.0,Friday,23,WeatherDelay,0.0,Day of Month,October,Weather
+10,4.0,Saturday,16,WeatherDelay,0.0,Day of Month,October,Weather
+10,5.0,Sunday,27,WeatherDelay,0.0,Day of Month,October,Weather
+10,6.0,Monday,27,WeatherDelay,0.0,Day of Month,October,Weather
+10,7.0,Tuesday,17,WeatherDelay,0.0,Day of Month,October,Weather
+10,8.0,Wednesday,22,WeatherDelay,0.0,Day of Month,October,Weather
+10,9.0,Thursday,20,WeatherDelay,0.0,Day of Month,October,Weather
+10,10.0,Friday,19,WeatherDelay,35.0,Day of Month,October,Weather
+10,11.0,Saturday,29,WeatherDelay,0.0,Day of Month,October,Weather
+10,12.0,Sunday,25,WeatherDelay,0.0,Day of Month,October,Weather
+10,13.0,Monday,41,WeatherDelay,4.0,Day of Month,October,Weather
+10,14.0,Tuesday,13,WeatherDelay,0.0,Day of Month,October,Weather
+10,15.0,Wednesday,28,WeatherDelay,0.0,Day of Month,October,Weather
+10,16.0,Thursday,28,WeatherDelay,0.0,Day of Month,October,Weather
+10,17.0,Friday,25,WeatherDelay,0.0,Day of Month,October,Weather
+10,18.0,Saturday,23,WeatherDelay,0.0,Day of Month,October,Weather
+10,19.0,Sunday,24,WeatherDelay,0.0,Day of Month,October,Weather
+10,20.0,Monday,28,WeatherDelay,0.0,Day of Month,October,Weather
+10,21.0,Tuesday,22,WeatherDelay,0.0,Day of Month,October,Weather
+10,22.0,Wednesday,15,WeatherDelay,0.0,Day of Month,October,Weather
+10,23.0,Thursday,21,WeatherDelay,0.0,Day of Month,October,Weather
+10,24.0,Friday,22,WeatherDelay,0.0,Day of Month,October,Weather
+10,25.0,Saturday,18,WeatherDelay,4.0,Day of Month,October,Weather
+10,26.0,Sunday,27,WeatherDelay,0.0,Day of Month,October,Weather
+10,27.0,Monday,26,WeatherDelay,0.0,Day of Month,October,Weather
+10,28.0,Tuesday,23,WeatherDelay,0.0,Day of Month,October,Weather
+10,29.0,Wednesday,13,WeatherDelay,0.0,Day of Month,October,Weather
+10,30.0,Thursday,21,WeatherDelay,22.0,Day of Month,October,Weather
+10,31.0,Friday,19,WeatherDelay,0.0,Day of Month,October,Weather
+11,1.0,Saturday,23,WeatherDelay,0.0,Day of Month,November,Weather
+11,2.0,Sunday,26,WeatherDelay,0.0,Day of Month,November,Weather
+11,3.0,Monday,19,WeatherDelay,0.0,Day of Month,November,Weather
+11,4.0,Tuesday,26,WeatherDelay,0.0,Day of Month,November,Weather
+11,5.0,Wednesday,18,WeatherDelay,0.0,Day of Month,November,Weather
+11,6.0,Thursday,25,WeatherDelay,0.0,Day of Month,November,Weather
+11,7.0,Friday,14,WeatherDelay,0.0,Day of Month,November,Weather
+11,8.0,Saturday,16,WeatherDelay,0.0,Day of Month,November,Weather
+11,9.0,Sunday,21,WeatherDelay,248.0,Day of Month,November,Weather
+11,10.0,Monday,18,WeatherDelay,0.0,Day of Month,November,Weather
+11,11.0,Tuesday,17,WeatherDelay,0.0,Day of Month,November,Weather
+11,12.0,Wednesday,18,WeatherDelay,0.0,Day of Month,November,Weather
+11,13.0,Thursday,19,WeatherDelay,0.0,Day of Month,November,Weather
+11,14.0,Friday,19,WeatherDelay,0.0,Day of Month,November,Weather
+11,15.0,Saturday,18,WeatherDelay,0.0,Day of Month,November,Weather
+11,16.0,Sunday,29,WeatherDelay,0.0,Day of Month,November,Weather
+11,17.0,Monday,20,WeatherDelay,0.0,Day of Month,November,Weather
+11,18.0,Tuesday,23,WeatherDelay,0.0,Day of Month,November,Weather
+11,19.0,Wednesday,20,WeatherDelay,0.0,Day of Month,November,Weather
+11,20.0,Thursday,27,WeatherDelay,233.0,Day of Month,November,Weather
+11,21.0,Friday,19,WeatherDelay,0.0,Day of Month,November,Weather
+11,22.0,Saturday,30,WeatherDelay,0.0,Day of Month,November,Weather
+11,23.0,Sunday,30,WeatherDelay,0.0,Day of Month,November,Weather
+11,24.0,Monday,25,WeatherDelay,162.0,Day of Month,November,Weather
+11,25.0,Tuesday,28,WeatherDelay,1.0,Day of Month,November,Weather
+11,26.0,Wednesday,35,WeatherDelay,0.0,Day of Month,November,Weather
+11,27.0,Thursday,10,WeatherDelay,0.0,Day of Month,November,Weather
+11,28.0,Friday,22,WeatherDelay,47.0,Day of Month,November,Weather
+11,29.0,Saturday,10,WeatherDelay,179.0,Day of Month,November,Weather
+11,30.0,Sunday,33,WeatherDelay,92.0,Day of Month,November,Weather
+12,1.0,Monday,25,WeatherDelay,916.0,Day of Month,December,Weather
+12,2.0,Tuesday,24,WeatherDelay,0.0,Day of Month,December,Weather
+12,3.0,Wednesday,26,WeatherDelay,0.0,Day of Month,December,Weather
+12,4.0,Thursday,14,WeatherDelay,0.0,Day of Month,December,Weather
+12,5.0,Friday,20,WeatherDelay,0.0,Day of Month,December,Weather
+12,6.0,Saturday,19,WeatherDelay,0.0,Day of Month,December,Weather
+12,7.0,Sunday,36,WeatherDelay,68.0,Day of Month,December,Weather
+12,8.0,Monday,23,WeatherDelay,0.0,Day of Month,December,Weather
+12,9.0,Tuesday,13,WeatherDelay,0.0,Day of Month,December,Weather
+12,10.0,Wednesday,21,WeatherDelay,15.0,Day of Month,December,Weather
+12,11.0,Thursday,22,WeatherDelay,0.0,Day of Month,December,Weather
+12,12.0,Friday,24,WeatherDelay,0.0,Day of Month,December,Weather
+12,13.0,Saturday,16,WeatherDelay,0.0,Day of Month,December,Weather
+12,14.0,Sunday,18,WeatherDelay,13.0,Day of Month,December,Weather
+12,15.0,Monday,27,WeatherDelay,0.0,Day of Month,December,Weather
+12,16.0,Tuesday,20,WeatherDelay,0.0,Day of Month,December,Weather
+12,17.0,Wednesday,27,WeatherDelay,119.0,Day of Month,December,Weather
+12,18.0,Thursday,16,WeatherDelay,0.0,Day of Month,December,Weather
+12,19.0,Friday,24,WeatherDelay,0.0,Day of Month,December,Weather
+12,20.0,Saturday,19,WeatherDelay,0.0,Day of Month,December,Weather
+12,21.0,Sunday,28,WeatherDelay,0.0,Day of Month,December,Weather
+3,20.0,Thursday,18,NASDelay,40.0,Day of Month,March,NAS
+3,21.0,Friday,17,NASDelay,19.0,Day of Month,March,NAS
+3,22.0,Saturday,15,NASDelay,13.0,Day of Month,March,NAS
+3,23.0,Sunday,23,NASDelay,69.0,Day of Month,March,NAS
+3,24.0,Monday,23,NASDelay,35.0,Day of Month,March,NAS
+3,25.0,Tuesday,19,NASDelay,0.0,Day of Month,March,NAS
+3,26.0,Wednesday,18,NASDelay,0.0,Day of Month,March,NAS
+3,27.0,Thursday,19,NASDelay,0.0,Day of Month,March,NAS
+3,28.0,Friday,26,NASDelay,7.0,Day of Month,March,NAS
+3,29.0,Saturday,20,NASDelay,98.0,Day of Month,March,NAS
+3,30.0,Sunday,14,NASDelay,64.0,Day of Month,March,NAS
+3,31.0,Monday,23,NASDelay,143.0,Day of Month,March,NAS
+4,1.0,Tuesday,24,NASDelay,2.0,Day of Month,April,NAS
+4,2.0,Wednesday,27,NASDelay,193.0,Day of Month,April,NAS
+4,3.0,Thursday,25,NASDelay,225.0,Day of Month,April,NAS
+4,4.0,Friday,23,NASDelay,89.0,Day of Month,April,NAS
+4,5.0,Saturday,11,NASDelay,61.0,Day of Month,April,NAS
+4,6.0,Sunday,30,NASDelay,15.0,Day of Month,April,NAS
+4,7.0,Monday,14,NASDelay,63.0,Day of Month,April,NAS
+4,8.0,Tuesday,19,NASDelay,103.0,Day of Month,April,NAS
+4,9.0,Wednesday,22,NASDelay,44.0,Day of Month,April,NAS
+4,10.0,Thursday,17,NASDelay,0.0,Day of Month,April,NAS
+4,11.0,Friday,30,NASDelay,3.0,Day of Month,April,NAS
+4,12.0,Saturday,23,NASDelay,10.0,Day of Month,April,NAS
+4,13.0,Sunday,25,NASDelay,22.0,Day of Month,April,NAS
+4,14.0,Monday,25,NASDelay,17.0,Day of Month,April,NAS
+4,15.0,Tuesday,28,NASDelay,0.0,Day of Month,April,NAS
+4,16.0,Wednesday,22,NASDelay,17.0,Day of Month,April,NAS
+4,17.0,Thursday,19,NASDelay,36.0,Day of Month,April,NAS
+4,18.0,Friday,23,NASDelay,38.0,Day of Month,April,NAS
+4,19.0,Saturday,16,NASDelay,15.0,Day of Month,April,NAS
+4,20.0,Sunday,17,NASDelay,15.0,Day of Month,April,NAS
+4,21.0,Monday,23,NASDelay,50.0,Day of Month,April,NAS
+4,22.0,Tuesday,19,NASDelay,4.0,Day of Month,April,NAS
+4,23.0,Wednesday,24,NASDelay,0.0,Day of Month,April,NAS
+4,24.0,Thursday,22,NASDelay,157.0,Day of Month,April,NAS
+4,25.0,Friday,26,NASDelay,30.0,Day of Month,April,NAS
+4,26.0,Saturday,14,NASDelay,0.0,Day of Month,April,NAS
+4,27.0,Sunday,15,NASDelay,22.0,Day of Month,April,NAS
+4,28.0,Monday,28,NASDelay,3.0,Day of Month,April,NAS
+4,29.0,Tuesday,17,NASDelay,38.0,Day of Month,April,NAS
+4,30.0,Wednesday,16,NASDelay,42.0,Day of Month,April,NAS
+5,1.0,Thursday,32,NASDelay,29.0,Day of Month,May,NAS
+5,2.0,Friday,24,NASDelay,266.0,Day of Month,May,NAS
+5,3.0,Saturday,25,NASDelay,4.0,Day of Month,May,NAS
+5,4.0,Sunday,17,NASDelay,70.0,Day of Month,May,NAS
+5,5.0,Monday,19,NASDelay,37.0,Day of Month,May,NAS
+5,6.0,Tuesday,20,NASDelay,315.0,Day of Month,May,NAS
+5,7.0,Wednesday,20,NASDelay,20.0,Day of Month,May,NAS
+5,8.0,Thursday,29,NASDelay,69.0,Day of Month,May,NAS
+5,9.0,Friday,21,NASDelay,3.0,Day of Month,May,NAS
+5,10.0,Saturday,17,NASDelay,28.0,Day of Month,May,NAS
+5,11.0,Sunday,26,NASDelay,51.0,Day of Month,May,NAS
+5,12.0,Monday,26,NASDelay,79.0,Day of Month,May,NAS
+5,13.0,Tuesday,13,NASDelay,96.0,Day of Month,May,NAS
+5,14.0,Wednesday,21,NASDelay,172.0,Day of Month,May,NAS
+5,15.0,Thursday,15,NASDelay,123.0,Day of Month,May,NAS
+5,16.0,Friday,21,NASDelay,119.0,Day of Month,May,NAS
+5,17.0,Saturday,17,NASDelay,0.0,Day of Month,May,NAS
+5,18.0,Sunday,25,NASDelay,57.0,Day of Month,May,NAS
+5,19.0,Monday,28,NASDelay,205.0,Day of Month,May,NAS
+5,20.0,Tuesday,26,NASDelay,133.0,Day of Month,May,NAS
+5,21.0,Wednesday,17,NASDelay,16.0,Day of Month,May,NAS
+5,22.0,Thursday,20,NASDelay,40.0,Day of Month,May,NAS
+5,23.0,Friday,27,NASDelay,19.0,Day of Month,May,NAS
+5,24.0,Saturday,16,NASDelay,4.0,Day of Month,May,NAS
+5,25.0,Sunday,20,NASDelay,34.0,Day of Month,May,NAS
+5,26.0,Monday,26,NASDelay,57.0,Day of Month,May,NAS
+5,27.0,Tuesday,14,NASDelay,19.0,Day of Month,May,NAS
+5,28.0,Wednesday,23,NASDelay,22.0,Day of Month,May,NAS
+5,29.0,Thursday,31,NASDelay,51.0,Day of Month,May,NAS
+5,30.0,Friday,29,NASDelay,127.0,Day of Month,May,NAS
+5,31.0,Saturday,21,NASDelay,0.0,Day of Month,May,NAS
+6,1.0,Sunday,21,NASDelay,37.0,Day of Month,June,NAS
+6,2.0,Monday,14,NASDelay,10.0,Day of Month,June,NAS
+6,3.0,Tuesday,15,NASDelay,55.0,Day of Month,June,NAS
+6,4.0,Wednesday,21,NASDelay,22.0,Day of Month,June,NAS
+6,5.0,Thursday,24,NASDelay,61.0,Day of Month,June,NAS
+6,6.0,Friday,25,NASDelay,44.0,Day of Month,June,NAS
+6,7.0,Saturday,24,NASDelay,44.0,Day of Month,June,NAS
+6,8.0,Sunday,24,NASDelay,56.0,Day of Month,June,NAS
+6,9.0,Monday,16,NASDelay,48.0,Day of Month,June,NAS
+6,10.0,Tuesday,23,NASDelay,222.0,Day of Month,June,NAS
+6,11.0,Wednesday,23,NASDelay,0.0,Day of Month,June,NAS
+6,12.0,Thursday,32,NASDelay,340.0,Day of Month,June,NAS
+6,13.0,Friday,28,NASDelay,114.0,Day of Month,June,NAS
+6,14.0,Saturday,18,NASDelay,60.0,Day of Month,June,NAS
+6,15.0,Sunday,22,NASDelay,185.0,Day of Month,June,NAS
+6,16.0,Monday,17,NASDelay,103.0,Day of Month,June,NAS
+6,17.0,Tuesday,22,NASDelay,351.0,Day of Month,June,NAS
+6,18.0,Wednesday,22,NASDelay,128.0,Day of Month,June,NAS
+6,19.0,Thursday,21,NASDelay,5.0,Day of Month,June,NAS
+6,20.0,Friday,23,NASDelay,29.0,Day of Month,June,NAS
+9,22.0,Monday,27,NASDelay,30.0,Day of Month,September,NAS
+9,23.0,Tuesday,19,NASDelay,35.0,Day of Month,September,NAS
+9,24.0,Wednesday,17,NASDelay,5.0,Day of Month,September,NAS
+9,25.0,Thursday,15,NASDelay,99.0,Day of Month,September,NAS
+9,26.0,Friday,27,NASDelay,38.0,Day of Month,September,NAS
+9,27.0,Saturday,15,NASDelay,0.0,Day of Month,September,NAS
+9,28.0,Sunday,18,NASDelay,0.0,Day of Month,September,NAS
+9,29.0,Monday,23,NASDelay,18.0,Day of Month,September,NAS
+9,30.0,Tuesday,16,NASDelay,0.0,Day of Month,September,NAS
+10,1.0,Wednesday,19,NASDelay,98.0,Day of Month,October,NAS
+10,2.0,Thursday,22,NASDelay,4.0,Day of Month,October,NAS
+10,3.0,Friday,23,NASDelay,98.0,Day of Month,October,NAS
+10,4.0,Saturday,16,NASDelay,42.0,Day of Month,October,NAS
+10,5.0,Sunday,27,NASDelay,46.0,Day of Month,October,NAS
+10,6.0,Monday,27,NASDelay,69.0,Day of Month,October,NAS
+10,7.0,Tuesday,17,NASDelay,78.0,Day of Month,October,NAS
+10,8.0,Wednesday,22,NASDelay,28.0,Day of Month,October,NAS
+10,9.0,Thursday,20,NASDelay,119.0,Day of Month,October,NAS
+10,10.0,Friday,19,NASDelay,81.0,Day of Month,October,NAS
+10,11.0,Saturday,29,NASDelay,28.0,Day of Month,October,NAS
+10,12.0,Sunday,25,NASDelay,14.0,Day of Month,October,NAS
+10,13.0,Monday,41,NASDelay,288.0,Day of Month,October,NAS
+10,14.0,Tuesday,13,NASDelay,0.0,Day of Month,October,NAS
+10,15.0,Wednesday,28,NASDelay,11.0,Day of Month,October,NAS
+10,16.0,Thursday,28,NASDelay,5.0,Day of Month,October,NAS
+10,17.0,Friday,25,NASDelay,32.0,Day of Month,October,NAS
+10,18.0,Saturday,23,NASDelay,107.0,Day of Month,October,NAS
+10,19.0,Sunday,24,NASDelay,33.0,Day of Month,October,NAS
+10,20.0,Monday,28,NASDelay,39.0,Day of Month,October,NAS
+10,21.0,Tuesday,22,NASDelay,108.0,Day of Month,October,NAS
+10,22.0,Wednesday,15,NASDelay,5.0,Day of Month,October,NAS
+10,23.0,Thursday,21,NASDelay,153.0,Day of Month,October,NAS
+10,24.0,Friday,22,NASDelay,144.0,Day of Month,October,NAS
+10,25.0,Saturday,18,NASDelay,4.0,Day of Month,October,NAS
+10,26.0,Sunday,27,NASDelay,500.0,Day of Month,October,NAS
+10,27.0,Monday,26,NASDelay,12.0,Day of Month,October,NAS
+10,28.0,Tuesday,23,NASDelay,115.0,Day of Month,October,NAS
+10,29.0,Wednesday,13,NASDelay,0.0,Day of Month,October,NAS
+10,30.0,Thursday,21,NASDelay,0.0,Day of Month,October,NAS
+10,31.0,Friday,19,NASDelay,142.0,Day of Month,October,NAS
+11,1.0,Saturday,23,NASDelay,72.0,Day of Month,November,NAS
+11,2.0,Sunday,26,NASDelay,1.0,Day of Month,November,NAS
+11,3.0,Monday,19,NASDelay,3.0,Day of Month,November,NAS
+11,4.0,Tuesday,26,NASDelay,139.0,Day of Month,November,NAS
+11,5.0,Wednesday,18,NASDelay,20.0,Day of Month,November,NAS
+11,6.0,Thursday,25,NASDelay,0.0,Day of Month,November,NAS
+11,7.0,Friday,14,NASDelay,137.0,Day of Month,November,NAS
+11,8.0,Saturday,16,NASDelay,193.0,Day of Month,November,NAS
+11,9.0,Sunday,21,NASDelay,144.0,Day of Month,November,NAS
+11,10.0,Monday,18,NASDelay,163.0,Day of Month,November,NAS
+11,11.0,Tuesday,17,NASDelay,49.0,Day of Month,November,NAS
+11,12.0,Wednesday,18,NASDelay,0.0,Day of Month,November,NAS
+11,13.0,Thursday,19,NASDelay,199.0,Day of Month,November,NAS
+11,14.0,Friday,19,NASDelay,0.0,Day of Month,November,NAS
+11,15.0,Saturday,18,NASDelay,0.0,Day of Month,November,NAS
+11,16.0,Sunday,29,NASDelay,121.0,Day of Month,November,NAS
+11,17.0,Monday,20,NASDelay,25.0,Day of Month,November,NAS
+11,18.0,Tuesday,23,NASDelay,66.0,Day of Month,November,NAS
+11,19.0,Wednesday,20,NASDelay,54.0,Day of Month,November,NAS
+11,20.0,Thursday,27,NASDelay,68.0,Day of Month,November,NAS
+11,21.0,Friday,19,NASDelay,35.0,Day of Month,November,NAS
+11,22.0,Saturday,30,NASDelay,0.0,Day of Month,November,NAS
+11,23.0,Sunday,30,NASDelay,44.0,Day of Month,November,NAS
+11,24.0,Monday,25,NASDelay,25.0,Day of Month,November,NAS
+11,25.0,Tuesday,28,NASDelay,61.0,Day of Month,November,NAS
+11,26.0,Wednesday,35,NASDelay,35.0,Day of Month,November,NAS
+11,27.0,Thursday,10,NASDelay,1.0,Day of Month,November,NAS
+11,28.0,Friday,22,NASDelay,22.0,Day of Month,November,NAS
+11,29.0,Saturday,10,NASDelay,83.0,Day of Month,November,NAS
+11,30.0,Sunday,33,NASDelay,227.0,Day of Month,November,NAS
+12,1.0,Monday,25,NASDelay,269.0,Day of Month,December,NAS
+12,2.0,Tuesday,24,NASDelay,72.0,Day of Month,December,NAS
+12,3.0,Wednesday,26,NASDelay,99.0,Day of Month,December,NAS
+12,4.0,Thursday,14,NASDelay,31.0,Day of Month,December,NAS
+12,5.0,Friday,20,NASDelay,8.0,Day of Month,December,NAS
+12,6.0,Saturday,19,NASDelay,6.0,Day of Month,December,NAS
+12,7.0,Sunday,36,NASDelay,402.0,Day of Month,December,NAS
+12,8.0,Monday,23,NASDelay,6.0,Day of Month,December,NAS
+12,9.0,Tuesday,13,NASDelay,62.0,Day of Month,December,NAS
+12,10.0,Wednesday,21,NASDelay,12.0,Day of Month,December,NAS
+12,11.0,Thursday,22,NASDelay,56.0,Day of Month,December,NAS
+12,12.0,Friday,24,NASDelay,2.0,Day of Month,December,NAS
+12,13.0,Saturday,16,NASDelay,38.0,Day of Month,December,NAS
+12,14.0,Sunday,18,NASDelay,95.0,Day of Month,December,NAS
+12,15.0,Monday,27,NASDelay,58.0,Day of Month,December,NAS
+12,16.0,Tuesday,20,NASDelay,35.0,Day of Month,December,NAS
+12,17.0,Wednesday,27,NASDelay,66.0,Day of Month,December,NAS
+12,18.0,Thursday,16,NASDelay,0.0,Day of Month,December,NAS
+12,19.0,Friday,24,NASDelay,411.0,Day of Month,December,NAS
+12,20.0,Saturday,19,NASDelay,0.0,Day of Month,December,NAS
+12,21.0,Sunday,28,NASDelay,42.0,Day of Month,December,NAS
+3,20.0,Thursday,18,LateAircraftDelay,329.0,Day of Month,March,Late aircraft
+3,21.0,Friday,17,LateAircraftDelay,0.0,Day of Month,March,Late aircraft
+3,22.0,Saturday,15,LateAircraftDelay,0.0,Day of Month,March,Late aircraft
+3,23.0,Sunday,23,LateAircraftDelay,62.0,Day of Month,March,Late aircraft
+3,24.0,Monday,23,LateAircraftDelay,68.0,Day of Month,March,Late aircraft
+3,25.0,Tuesday,19,LateAircraftDelay,20.0,Day of Month,March,Late aircraft
+3,26.0,Wednesday,18,LateAircraftDelay,4.0,Day of Month,March,Late aircraft
+3,27.0,Thursday,19,LateAircraftDelay,0.0,Day of Month,March,Late aircraft
+3,28.0,Friday,26,LateAircraftDelay,4.0,Day of Month,March,Late aircraft
+3,29.0,Saturday,20,LateAircraftDelay,190.0,Day of Month,March,Late aircraft
+3,30.0,Sunday,14,LateAircraftDelay,105.0,Day of Month,March,Late aircraft
+3,31.0,Monday,23,LateAircraftDelay,136.0,Day of Month,March,Late aircraft
+4,1.0,Tuesday,24,LateAircraftDelay,17.0,Day of Month,April,Late aircraft
+4,2.0,Wednesday,27,LateAircraftDelay,523.0,Day of Month,April,Late aircraft
+4,3.0,Thursday,25,LateAircraftDelay,354.0,Day of Month,April,Late aircraft
+4,4.0,Friday,23,LateAircraftDelay,250.0,Day of Month,April,Late aircraft
+4,5.0,Saturday,11,LateAircraftDelay,122.0,Day of Month,April,Late aircraft
+4,6.0,Sunday,30,LateAircraftDelay,305.0,Day of Month,April,Late aircraft
+4,7.0,Monday,14,LateAircraftDelay,142.0,Day of Month,April,Late aircraft
+4,8.0,Tuesday,19,LateAircraftDelay,89.0,Day of Month,April,Late aircraft
+4,9.0,Wednesday,22,LateAircraftDelay,0.0,Day of Month,April,Late aircraft
+4,10.0,Thursday,17,LateAircraftDelay,37.0,Day of Month,April,Late aircraft
+4,11.0,Friday,30,LateAircraftDelay,336.0,Day of Month,April,Late aircraft
+4,12.0,Saturday,23,LateAircraftDelay,14.0,Day of Month,April,Late aircraft
+4,13.0,Sunday,25,LateAircraftDelay,62.0,Day of Month,April,Late aircraft
+4,14.0,Monday,25,LateAircraftDelay,60.0,Day of Month,April,Late aircraft
+4,15.0,Tuesday,28,LateAircraftDelay,57.0,Day of Month,April,Late aircraft
+4,16.0,Wednesday,22,LateAircraftDelay,50.0,Day of Month,April,Late aircraft
+4,17.0,Thursday,19,LateAircraftDelay,173.0,Day of Month,April,Late aircraft
+4,18.0,Friday,23,LateAircraftDelay,60.0,Day of Month,April,Late aircraft
+4,19.0,Saturday,16,LateAircraftDelay,73.0,Day of Month,April,Late aircraft
+4,20.0,Sunday,17,LateAircraftDelay,182.0,Day of Month,April,Late aircraft
+4,21.0,Monday,23,LateAircraftDelay,160.0,Day of Month,April,Late aircraft
+4,22.0,Tuesday,19,LateAircraftDelay,0.0,Day of Month,April,Late aircraft
+4,23.0,Wednesday,24,LateAircraftDelay,149.0,Day of Month,April,Late aircraft
+4,24.0,Thursday,22,LateAircraftDelay,9.0,Day of Month,April,Late aircraft
+4,25.0,Friday,26,LateAircraftDelay,105.0,Day of Month,April,Late aircraft
+4,26.0,Saturday,14,LateAircraftDelay,15.0,Day of Month,April,Late aircraft
+4,27.0,Sunday,15,LateAircraftDelay,0.0,Day of Month,April,Late aircraft
+4,28.0,Monday,28,LateAircraftDelay,62.0,Day of Month,April,Late aircraft
+4,29.0,Tuesday,17,LateAircraftDelay,0.0,Day of Month,April,Late aircraft
+4,30.0,Wednesday,16,LateAircraftDelay,15.0,Day of Month,April,Late aircraft
+5,1.0,Thursday,32,LateAircraftDelay,810.0,Day of Month,May,Late aircraft
+5,2.0,Friday,24,LateAircraftDelay,342.0,Day of Month,May,Late aircraft
+5,3.0,Saturday,25,LateAircraftDelay,42.0,Day of Month,May,Late aircraft
+5,4.0,Sunday,17,LateAircraftDelay,246.0,Day of Month,May,Late aircraft
+5,5.0,Monday,19,LateAircraftDelay,229.0,Day of Month,May,Late aircraft
+5,6.0,Tuesday,20,LateAircraftDelay,494.0,Day of Month,May,Late aircraft
+5,7.0,Wednesday,20,LateAircraftDelay,240.0,Day of Month,May,Late aircraft
+5,8.0,Thursday,29,LateAircraftDelay,49.0,Day of Month,May,Late aircraft
+5,9.0,Friday,21,LateAircraftDelay,91.0,Day of Month,May,Late aircraft
+5,10.0,Saturday,17,LateAircraftDelay,0.0,Day of Month,May,Late aircraft
+5,11.0,Sunday,26,LateAircraftDelay,433.0,Day of Month,May,Late aircraft
+5,12.0,Monday,26,LateAircraftDelay,61.0,Day of Month,May,Late aircraft
+5,13.0,Tuesday,13,LateAircraftDelay,0.0,Day of Month,May,Late aircraft
+5,14.0,Wednesday,21,LateAircraftDelay,57.0,Day of Month,May,Late aircraft
+5,15.0,Thursday,15,LateAircraftDelay,57.0,Day of Month,May,Late aircraft
+5,16.0,Friday,21,LateAircraftDelay,131.0,Day of Month,May,Late aircraft
+5,17.0,Saturday,17,LateAircraftDelay,39.0,Day of Month,May,Late aircraft
+5,18.0,Sunday,25,LateAircraftDelay,44.0,Day of Month,May,Late aircraft
+5,19.0,Monday,28,LateAircraftDelay,215.0,Day of Month,May,Late aircraft
+5,20.0,Tuesday,26,LateAircraftDelay,68.0,Day of Month,May,Late aircraft
+5,21.0,Wednesday,17,LateAircraftDelay,28.0,Day of Month,May,Late aircraft
+5,22.0,Thursday,20,LateAircraftDelay,201.0,Day of Month,May,Late aircraft
+5,23.0,Friday,27,LateAircraftDelay,28.0,Day of Month,May,Late aircraft
+5,24.0,Saturday,16,LateAircraftDelay,53.0,Day of Month,May,Late aircraft
+5,25.0,Sunday,20,LateAircraftDelay,240.0,Day of Month,May,Late aircraft
+5,26.0,Monday,26,LateAircraftDelay,101.0,Day of Month,May,Late aircraft
+5,27.0,Tuesday,14,LateAircraftDelay,81.0,Day of Month,May,Late aircraft
+5,28.0,Wednesday,23,LateAircraftDelay,194.0,Day of Month,May,Late aircraft
+5,29.0,Thursday,31,LateAircraftDelay,229.0,Day of Month,May,Late aircraft
+5,30.0,Friday,29,LateAircraftDelay,206.0,Day of Month,May,Late aircraft
+5,31.0,Saturday,21,LateAircraftDelay,66.0,Day of Month,May,Late aircraft
+6,1.0,Sunday,21,LateAircraftDelay,4.0,Day of Month,June,Late aircraft
+6,2.0,Monday,14,LateAircraftDelay,176.0,Day of Month,June,Late aircraft
+6,3.0,Tuesday,15,LateAircraftDelay,148.0,Day of Month,June,Late aircraft
+6,4.0,Wednesday,21,LateAircraftDelay,45.0,Day of Month,June,Late aircraft
+6,5.0,Thursday,24,LateAircraftDelay,66.0,Day of Month,June,Late aircraft
+6,6.0,Friday,25,LateAircraftDelay,293.0,Day of Month,June,Late aircraft
+6,7.0,Saturday,24,LateAircraftDelay,53.0,Day of Month,June,Late aircraft
+6,8.0,Sunday,24,LateAircraftDelay,198.0,Day of Month,June,Late aircraft
+6,9.0,Monday,16,LateAircraftDelay,245.0,Day of Month,June,Late aircraft
+6,10.0,Tuesday,23,LateAircraftDelay,49.0,Day of Month,June,Late aircraft
+6,11.0,Wednesday,23,LateAircraftDelay,89.0,Day of Month,June,Late aircraft
+6,12.0,Thursday,32,LateAircraftDelay,449.0,Day of Month,June,Late aircraft
+6,13.0,Friday,28,LateAircraftDelay,353.0,Day of Month,June,Late aircraft
+6,14.0,Saturday,18,LateAircraftDelay,231.0,Day of Month,June,Late aircraft
+6,15.0,Sunday,22,LateAircraftDelay,173.0,Day of Month,June,Late aircraft
+6,16.0,Monday,17,LateAircraftDelay,49.0,Day of Month,June,Late aircraft
+6,17.0,Tuesday,22,LateAircraftDelay,57.0,Day of Month,June,Late aircraft
+6,18.0,Wednesday,22,LateAircraftDelay,70.0,Day of Month,June,Late aircraft
+6,19.0,Thursday,21,LateAircraftDelay,309.0,Day of Month,June,Late aircraft
+6,20.0,Friday,23,LateAircraftDelay,152.0,Day of Month,June,Late aircraft
+9,22.0,Monday,27,LateAircraftDelay,60.0,Day of Month,September,Late aircraft
+9,23.0,Tuesday,19,LateAircraftDelay,0.0,Day of Month,September,Late aircraft
+9,24.0,Wednesday,17,LateAircraftDelay,67.0,Day of Month,September,Late aircraft
+9,25.0,Thursday,15,LateAircraftDelay,94.0,Day of Month,September,Late aircraft
+9,26.0,Friday,27,LateAircraftDelay,80.0,Day of Month,September,Late aircraft
+9,27.0,Saturday,15,LateAircraftDelay,0.0,Day of Month,September,Late aircraft
+9,28.0,Sunday,18,LateAircraftDelay,30.0,Day of Month,September,Late aircraft
+9,29.0,Monday,23,LateAircraftDelay,0.0,Day of Month,September,Late aircraft
+9,30.0,Tuesday,16,LateAircraftDelay,0.0,Day of Month,September,Late aircraft
+10,1.0,Wednesday,19,LateAircraftDelay,0.0,Day of Month,October,Late aircraft
+10,2.0,Thursday,22,LateAircraftDelay,161.0,Day of Month,October,Late aircraft
+10,3.0,Friday,23,LateAircraftDelay,50.0,Day of Month,October,Late aircraft
+10,4.0,Saturday,16,LateAircraftDelay,23.0,Day of Month,October,Late aircraft
+10,5.0,Sunday,27,LateAircraftDelay,189.0,Day of Month,October,Late aircraft
+10,6.0,Monday,27,LateAircraftDelay,83.0,Day of Month,October,Late aircraft
+10,7.0,Tuesday,17,LateAircraftDelay,0.0,Day of Month,October,Late aircraft
+10,8.0,Wednesday,22,LateAircraftDelay,112.0,Day of Month,October,Late aircraft
+10,9.0,Thursday,20,LateAircraftDelay,49.0,Day of Month,October,Late aircraft
+10,10.0,Friday,19,LateAircraftDelay,25.0,Day of Month,October,Late aircraft
+10,11.0,Saturday,29,LateAircraftDelay,114.0,Day of Month,October,Late aircraft
+10,12.0,Sunday,25,LateAircraftDelay,45.0,Day of Month,October,Late aircraft
+10,13.0,Monday,41,LateAircraftDelay,1081.0,Day of Month,October,Late aircraft
+10,14.0,Tuesday,13,LateAircraftDelay,152.0,Day of Month,October,Late aircraft
+10,15.0,Wednesday,28,LateAircraftDelay,71.0,Day of Month,October,Late aircraft
+10,16.0,Thursday,28,LateAircraftDelay,107.0,Day of Month,October,Late aircraft
+10,17.0,Friday,25,LateAircraftDelay,36.0,Day of Month,October,Late aircraft
+10,18.0,Saturday,23,LateAircraftDelay,41.0,Day of Month,October,Late aircraft
+10,19.0,Sunday,24,LateAircraftDelay,465.0,Day of Month,October,Late aircraft
+10,20.0,Monday,28,LateAircraftDelay,34.0,Day of Month,October,Late aircraft
+10,21.0,Tuesday,22,LateAircraftDelay,36.0,Day of Month,October,Late aircraft
+10,22.0,Wednesday,15,LateAircraftDelay,15.0,Day of Month,October,Late aircraft
+10,23.0,Thursday,21,LateAircraftDelay,30.0,Day of Month,October,Late aircraft
+10,24.0,Friday,22,LateAircraftDelay,80.0,Day of Month,October,Late aircraft
+10,25.0,Saturday,18,LateAircraftDelay,42.0,Day of Month,October,Late aircraft
+10,26.0,Sunday,27,LateAircraftDelay,419.0,Day of Month,October,Late aircraft
+10,27.0,Monday,26,LateAircraftDelay,168.0,Day of Month,October,Late aircraft
+10,28.0,Tuesday,23,LateAircraftDelay,0.0,Day of Month,October,Late aircraft
+10,29.0,Wednesday,13,LateAircraftDelay,0.0,Day of Month,October,Late aircraft
+10,30.0,Thursday,21,LateAircraftDelay,88.0,Day of Month,October,Late aircraft
+10,31.0,Friday,19,LateAircraftDelay,27.0,Day of Month,October,Late aircraft
+11,1.0,Saturday,23,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,2.0,Sunday,26,LateAircraftDelay,69.0,Day of Month,November,Late aircraft
+11,3.0,Monday,19,LateAircraftDelay,14.0,Day of Month,November,Late aircraft
+11,4.0,Tuesday,26,LateAircraftDelay,215.0,Day of Month,November,Late aircraft
+11,5.0,Wednesday,18,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,6.0,Thursday,25,LateAircraftDelay,103.0,Day of Month,November,Late aircraft
+11,7.0,Friday,14,LateAircraftDelay,81.0,Day of Month,November,Late aircraft
+11,8.0,Saturday,16,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,9.0,Sunday,21,LateAircraftDelay,51.0,Day of Month,November,Late aircraft
+11,10.0,Monday,18,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,11.0,Tuesday,17,LateAircraftDelay,13.0,Day of Month,November,Late aircraft
+11,12.0,Wednesday,18,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,13.0,Thursday,19,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,14.0,Friday,19,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,15.0,Saturday,18,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,16.0,Sunday,29,LateAircraftDelay,40.0,Day of Month,November,Late aircraft
+11,17.0,Monday,20,LateAircraftDelay,44.0,Day of Month,November,Late aircraft
+11,18.0,Tuesday,23,LateAircraftDelay,126.0,Day of Month,November,Late aircraft
+11,19.0,Wednesday,20,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,20.0,Thursday,27,LateAircraftDelay,92.0,Day of Month,November,Late aircraft
+11,21.0,Friday,19,LateAircraftDelay,256.0,Day of Month,November,Late aircraft
+11,22.0,Saturday,30,LateAircraftDelay,85.0,Day of Month,November,Late aircraft
+11,23.0,Sunday,30,LateAircraftDelay,142.0,Day of Month,November,Late aircraft
+11,24.0,Monday,25,LateAircraftDelay,0.0,Day of Month,November,Late aircraft
+11,25.0,Tuesday,28,LateAircraftDelay,91.0,Day of Month,November,Late aircraft
+11,26.0,Wednesday,35,LateAircraftDelay,67.0,Day of Month,November,Late aircraft
+11,27.0,Thursday,10,LateAircraftDelay,121.0,Day of Month,November,Late aircraft
+11,28.0,Friday,22,LateAircraftDelay,97.0,Day of Month,November,Late aircraft
+11,29.0,Saturday,10,LateAircraftDelay,71.0,Day of Month,November,Late aircraft
+11,30.0,Sunday,33,LateAircraftDelay,1378.0,Day of Month,November,Late aircraft
+12,1.0,Monday,25,LateAircraftDelay,217.0,Day of Month,December,Late aircraft
+12,2.0,Tuesday,24,LateAircraftDelay,456.0,Day of Month,December,Late aircraft
+12,3.0,Wednesday,26,LateAircraftDelay,247.0,Day of Month,December,Late aircraft
+12,4.0,Thursday,14,LateAircraftDelay,0.0,Day of Month,December,Late aircraft
+12,5.0,Friday,20,LateAircraftDelay,46.0,Day of Month,December,Late aircraft
+12,6.0,Saturday,19,LateAircraftDelay,67.0,Day of Month,December,Late aircraft
+12,7.0,Sunday,36,LateAircraftDelay,452.0,Day of Month,December,Late aircraft
+12,8.0,Monday,23,LateAircraftDelay,286.0,Day of Month,December,Late aircraft
+12,9.0,Tuesday,13,LateAircraftDelay,42.0,Day of Month,December,Late aircraft
+12,10.0,Wednesday,21,LateAircraftDelay,11.0,Day of Month,December,Late aircraft
+12,11.0,Thursday,22,LateAircraftDelay,118.0,Day of Month,December,Late aircraft
+12,12.0,Friday,24,LateAircraftDelay,69.0,Day of Month,December,Late aircraft
+12,13.0,Saturday,16,LateAircraftDelay,39.0,Day of Month,December,Late aircraft
+12,14.0,Sunday,18,LateAircraftDelay,201.0,Day of Month,December,Late aircraft
+12,15.0,Monday,27,LateAircraftDelay,198.0,Day of Month,December,Late aircraft
+12,16.0,Tuesday,20,LateAircraftDelay,111.0,Day of Month,December,Late aircraft
+12,17.0,Wednesday,27,LateAircraftDelay,88.0,Day of Month,December,Late aircraft
+12,18.0,Thursday,16,LateAircraftDelay,0.0,Day of Month,December,Late aircraft
+12,19.0,Friday,24,LateAircraftDelay,110.0,Day of Month,December,Late aircraft
+12,20.0,Saturday,19,LateAircraftDelay,83.0,Day of Month,December,Late aircraft
+12,21.0,Sunday,28,LateAircraftDelay,338.0,Day of Month,December,Late aircraft
+3,,Friday,43,CarrierDelay,84.0,Day of Week,March,Carrier
+3,,Friday,43,LateAircraftDelay,4.0,Day of Week,March,Late aircraft
+3,,Friday,43,NASDelay,26.0,Day of Week,March,NAS
+3,,Friday,43,WeatherDelay,0.0,Day of Week,March,Weather
+3,,Monday,46,CarrierDelay,483.0,Day of Week,March,Carrier
+3,,Monday,46,LateAircraftDelay,204.0,Day of Week,March,Late aircraft
+3,,Monday,46,NASDelay,178.0,Day of Week,March,NAS
+3,,Monday,46,WeatherDelay,0.0,Day of Week,March,Weather
+3,,Saturday,35,CarrierDelay,175.0,Day of Week,March,Carrier
+3,,Saturday,35,LateAircraftDelay,190.0,Day of Week,March,Late aircraft
+3,,Saturday,35,NASDelay,111.0,Day of Week,March,NAS
+3,,Saturday,35,WeatherDelay,0.0,Day of Week,March,Weather
+3,,Sunday,37,CarrierDelay,112.0,Day of Week,March,Carrier
+3,,Sunday,37,LateAircraftDelay,167.0,Day of Week,March,Late aircraft
+3,,Sunday,37,NASDelay,133.0,Day of Week,March,NAS
+3,,Sunday,37,WeatherDelay,0.0,Day of Week,March,Weather
+3,,Thursday,37,CarrierDelay,29.0,Day of Week,March,Carrier
+3,,Thursday,37,LateAircraftDelay,329.0,Day of Week,March,Late aircraft
+3,,Thursday,37,NASDelay,40.0,Day of Week,March,NAS
+3,,Thursday,37,WeatherDelay,103.0,Day of Week,March,Weather
+3,,Tuesday,19,CarrierDelay,30.0,Day of Week,March,Carrier
+3,,Tuesday,19,LateAircraftDelay,20.0,Day of Week,March,Late aircraft
+3,,Tuesday,19,NASDelay,0.0,Day of Week,March,NAS
+3,,Tuesday,19,WeatherDelay,0.0,Day of Week,March,Weather
+3,,Wednesday,18,CarrierDelay,79.0,Day of Week,March,Carrier
+3,,Wednesday,18,LateAircraftDelay,4.0,Day of Week,March,Late aircraft
+3,,Wednesday,18,NASDelay,0.0,Day of Week,March,NAS
+3,,Wednesday,18,WeatherDelay,0.0,Day of Week,March,Weather
+4,,Friday,102,CarrierDelay,553.0,Day of Week,April,Carrier
+4,,Friday,102,LateAircraftDelay,751.0,Day of Week,April,Late aircraft
+4,,Friday,102,NASDelay,160.0,Day of Week,April,NAS
+4,,Friday,102,WeatherDelay,0.0,Day of Week,April,Weather
+4,,Monday,90,CarrierDelay,66.0,Day of Week,April,Carrier
+4,,Monday,90,LateAircraftDelay,424.0,Day of Week,April,Late aircraft
+4,,Monday,90,NASDelay,133.0,Day of Week,April,NAS
+4,,Monday,90,WeatherDelay,0.0,Day of Week,April,Weather
+4,,Saturday,64,CarrierDelay,200.0,Day of Week,April,Carrier
+4,,Saturday,64,LateAircraftDelay,224.0,Day of Week,April,Late aircraft
+4,,Saturday,64,NASDelay,86.0,Day of Week,April,NAS
+4,,Saturday,64,WeatherDelay,0.0,Day of Week,April,Weather
+4,,Sunday,87,CarrierDelay,34.0,Day of Week,April,Carrier
+4,,Sunday,87,LateAircraftDelay,549.0,Day of Week,April,Late aircraft
+4,,Sunday,87,NASDelay,74.0,Day of Week,April,NAS
+4,,Sunday,87,WeatherDelay,126.0,Day of Week,April,Weather
+4,,Thursday,83,CarrierDelay,224.0,Day of Week,April,Carrier
+4,,Thursday,83,LateAircraftDelay,573.0,Day of Week,April,Late aircraft
+4,,Thursday,83,NASDelay,418.0,Day of Week,April,NAS
+4,,Thursday,83,WeatherDelay,3.0,Day of Week,April,Weather
+4,,Tuesday,107,CarrierDelay,398.0,Day of Week,April,Carrier
+4,,Tuesday,107,LateAircraftDelay,163.0,Day of Week,April,Late aircraft
+4,,Tuesday,107,NASDelay,147.0,Day of Week,April,NAS
+4,,Tuesday,107,WeatherDelay,17.0,Day of Week,April,Weather
+4,,Wednesday,111,CarrierDelay,461.0,Day of Week,April,Carrier
+4,,Wednesday,111,LateAircraftDelay,737.0,Day of Week,April,Late aircraft
+4,,Wednesday,111,NASDelay,296.0,Day of Week,April,NAS
+4,,Wednesday,111,WeatherDelay,76.0,Day of Week,April,Weather
+5,,Friday,122,CarrierDelay,794.0,Day of Week,May,Carrier
+5,,Friday,122,LateAircraftDelay,798.0,Day of Week,May,Late aircraft
+5,,Friday,122,NASDelay,534.0,Day of Week,May,NAS
+5,,Friday,122,WeatherDelay,133.0,Day of Week,May,Weather
+5,,Monday,99,CarrierDelay,1387.0,Day of Week,May,Carrier
+5,,Monday,99,LateAircraftDelay,606.0,Day of Week,May,Late aircraft
+5,,Monday,99,NASDelay,378.0,Day of Week,May,NAS
+5,,Monday,99,WeatherDelay,0.0,Day of Week,May,Weather
+5,,Saturday,96,CarrierDelay,115.0,Day of Week,May,Carrier
+5,,Saturday,96,LateAircraftDelay,200.0,Day of Week,May,Late aircraft
+5,,Saturday,96,NASDelay,36.0,Day of Week,May,NAS
+5,,Saturday,96,WeatherDelay,0.0,Day of Week,May,Weather
+5,,Sunday,88,CarrierDelay,93.0,Day of Week,May,Carrier
+5,,Sunday,88,LateAircraftDelay,963.0,Day of Week,May,Late aircraft
+5,,Sunday,88,NASDelay,212.0,Day of Week,May,NAS
+5,,Sunday,88,WeatherDelay,29.0,Day of Week,May,Weather
+5,,Thursday,127,CarrierDelay,2618.0,Day of Week,May,Carrier
+5,,Thursday,127,LateAircraftDelay,1346.0,Day of Week,May,Late aircraft
+5,,Thursday,127,NASDelay,312.0,Day of Week,May,NAS
+5,,Thursday,127,WeatherDelay,92.0,Day of Week,May,Weather
+5,,Tuesday,73,CarrierDelay,348.0,Day of Week,May,Carrier
+5,,Tuesday,73,LateAircraftDelay,643.0,Day of Week,May,Late aircraft
+5,,Tuesday,73,NASDelay,563.0,Day of Week,May,NAS
+5,,Tuesday,73,WeatherDelay,347.0,Day of Week,May,Weather
+5,,Wednesday,81,CarrierDelay,764.0,Day of Week,May,Carrier
+5,,Wednesday,81,LateAircraftDelay,519.0,Day of Week,May,Late aircraft
+5,,Wednesday,81,NASDelay,230.0,Day of Week,May,NAS
+5,,Wednesday,81,WeatherDelay,2.0,Day of Week,May,Weather
+6,,Friday,76,CarrierDelay,324.0,Day of Week,June,Carrier
+6,,Friday,76,LateAircraftDelay,798.0,Day of Week,June,Late aircraft
+6,,Friday,76,NASDelay,187.0,Day of Week,June,NAS
+6,,Friday,76,WeatherDelay,91.0,Day of Week,June,Weather
+6,,Monday,47,CarrierDelay,466.0,Day of Week,June,Carrier
+6,,Monday,47,LateAircraftDelay,470.0,Day of Week,June,Late aircraft
+6,,Monday,47,NASDelay,161.0,Day of Week,June,NAS
+6,,Monday,47,WeatherDelay,154.0,Day of Week,June,Weather
+6,,Saturday,42,CarrierDelay,42.0,Day of Week,June,Carrier
+6,,Saturday,42,LateAircraftDelay,284.0,Day of Week,June,Late aircraft
+6,,Saturday,42,NASDelay,104.0,Day of Week,June,NAS
+6,,Saturday,42,WeatherDelay,17.0,Day of Week,June,Weather
+6,,Sunday,67,CarrierDelay,720.0,Day of Week,June,Carrier
+6,,Sunday,67,LateAircraftDelay,375.0,Day of Week,June,Late aircraft
+6,,Sunday,67,NASDelay,278.0,Day of Week,June,NAS
+6,,Sunday,67,WeatherDelay,39.0,Day of Week,June,Weather
+6,,Thursday,77,CarrierDelay,476.0,Day of Week,June,Carrier
+6,,Thursday,77,LateAircraftDelay,824.0,Day of Week,June,Late aircraft
+6,,Thursday,77,NASDelay,406.0,Day of Week,June,NAS
+6,,Thursday,77,WeatherDelay,111.0,Day of Week,June,Weather
+6,,Tuesday,60,CarrierDelay,396.0,Day of Week,June,Carrier
+6,,Tuesday,60,LateAircraftDelay,254.0,Day of Week,June,Late aircraft
+6,,Tuesday,60,NASDelay,628.0,Day of Week,June,NAS
+6,,Tuesday,60,WeatherDelay,71.0,Day of Week,June,Weather
+6,,Wednesday,66,CarrierDelay,450.0,Day of Week,June,Carrier
+6,,Wednesday,66,LateAircraftDelay,204.0,Day of Week,June,Late aircraft
+6,,Wednesday,66,NASDelay,150.0,Day of Week,June,NAS
+6,,Wednesday,66,WeatherDelay,0.0,Day of Week,June,Weather
+9,,Friday,27,CarrierDelay,110.0,Day of Week,September,Carrier
+9,,Friday,27,LateAircraftDelay,80.0,Day of Week,September,Late aircraft
+9,,Friday,27,NASDelay,38.0,Day of Week,September,NAS
+9,,Friday,27,WeatherDelay,0.0,Day of Week,September,Weather
+9,,Monday,50,CarrierDelay,60.0,Day of Week,September,Carrier
+9,,Monday,50,LateAircraftDelay,60.0,Day of Week,September,Late aircraft
+9,,Monday,50,NASDelay,48.0,Day of Week,September,NAS
+9,,Monday,50,WeatherDelay,60.0,Day of Week,September,Weather
+9,,Saturday,15,CarrierDelay,0.0,Day of Week,September,Carrier
+9,,Saturday,15,LateAircraftDelay,0.0,Day of Week,September,Late aircraft
+9,,Saturday,15,NASDelay,0.0,Day of Week,September,NAS
+9,,Saturday,15,WeatherDelay,0.0,Day of Week,September,Weather
+9,,Sunday,18,CarrierDelay,10.0,Day of Week,September,Carrier
+9,,Sunday,18,LateAircraftDelay,30.0,Day of Week,September,Late aircraft
+9,,Sunday,18,NASDelay,0.0,Day of Week,September,NAS
+9,,Sunday,18,WeatherDelay,0.0,Day of Week,September,Weather
+9,,Thursday,15,CarrierDelay,18.0,Day of Week,September,Carrier
+9,,Thursday,15,LateAircraftDelay,94.0,Day of Week,September,Late aircraft
+9,,Thursday,15,NASDelay,99.0,Day of Week,September,NAS
+9,,Thursday,15,WeatherDelay,0.0,Day of Week,September,Weather
+9,,Tuesday,35,CarrierDelay,0.0,Day of Week,September,Carrier
+9,,Tuesday,35,LateAircraftDelay,0.0,Day of Week,September,Late aircraft
+9,,Tuesday,35,NASDelay,35.0,Day of Week,September,NAS
+9,,Tuesday,35,WeatherDelay,0.0,Day of Week,September,Weather
+9,,Wednesday,17,CarrierDelay,11.0,Day of Week,September,Carrier
+9,,Wednesday,17,LateAircraftDelay,67.0,Day of Week,September,Late aircraft
+9,,Wednesday,17,NASDelay,5.0,Day of Week,September,NAS
+9,,Wednesday,17,WeatherDelay,8.0,Day of Week,September,Weather
+10,,Friday,108,CarrierDelay,1120.0,Day of Week,October,Carrier
+10,,Friday,108,LateAircraftDelay,218.0,Day of Week,October,Late aircraft
+10,,Friday,108,NASDelay,497.0,Day of Week,October,NAS
+10,,Friday,108,WeatherDelay,35.0,Day of Week,October,Weather
+10,,Monday,122,CarrierDelay,801.0,Day of Week,October,Carrier
+10,,Monday,122,LateAircraftDelay,1366.0,Day of Week,October,Late aircraft
+10,,Monday,122,NASDelay,408.0,Day of Week,October,NAS
+10,,Monday,122,WeatherDelay,4.0,Day of Week,October,Weather
+10,,Saturday,86,CarrierDelay,43.0,Day of Week,October,Carrier
+10,,Saturday,86,LateAircraftDelay,220.0,Day of Week,October,Late aircraft
+10,,Saturday,86,NASDelay,181.0,Day of Week,October,NAS
+10,,Saturday,86,WeatherDelay,4.0,Day of Week,October,Weather
+10,,Sunday,103,CarrierDelay,599.0,Day of Week,October,Carrier
+10,,Sunday,103,LateAircraftDelay,1118.0,Day of Week,October,Late aircraft
+10,,Sunday,103,NASDelay,593.0,Day of Week,October,NAS
+10,,Sunday,103,WeatherDelay,0.0,Day of Week,October,Weather
+10,,Thursday,112,CarrierDelay,409.0,Day of Week,October,Carrier
+10,,Thursday,112,LateAircraftDelay,435.0,Day of Week,October,Late aircraft
+10,,Thursday,112,NASDelay,281.0,Day of Week,October,NAS
+10,,Thursday,112,WeatherDelay,22.0,Day of Week,October,Weather
+10,,Tuesday,75,CarrierDelay,371.0,Day of Week,October,Carrier
+10,,Tuesday,75,LateAircraftDelay,188.0,Day of Week,October,Late aircraft
+10,,Tuesday,75,NASDelay,301.0,Day of Week,October,NAS
+10,,Tuesday,75,WeatherDelay,0.0,Day of Week,October,Weather
+10,,Wednesday,97,CarrierDelay,300.0,Day of Week,October,Carrier
+10,,Wednesday,97,LateAircraftDelay,198.0,Day of Week,October,Late aircraft
+10,,Wednesday,97,NASDelay,142.0,Day of Week,October,NAS
+10,,Wednesday,97,WeatherDelay,0.0,Day of Week,October,Weather
+11,,Friday,74,CarrierDelay,875.0,Day of Week,November,Carrier
+11,,Friday,74,LateAircraftDelay,434.0,Day of Week,November,Late aircraft
+11,,Friday,74,NASDelay,194.0,Day of Week,November,NAS
+11,,Friday,74,WeatherDelay,47.0,Day of Week,November,Weather
+11,,Monday,82,CarrierDelay,180.0,Day of Week,November,Carrier
+11,,Monday,82,LateAircraftDelay,58.0,Day of Week,November,Late aircraft
+11,,Monday,82,NASDelay,216.0,Day of Week,November,NAS
+11,,Monday,82,WeatherDelay,162.0,Day of Week,November,Weather
+11,,Saturday,97,CarrierDelay,61.0,Day of Week,November,Carrier
+11,,Saturday,97,LateAircraftDelay,156.0,Day of Week,November,Late aircraft
+11,,Saturday,97,NASDelay,348.0,Day of Week,November,NAS
+11,,Saturday,97,WeatherDelay,179.0,Day of Week,November,Weather
+11,,Sunday,139,CarrierDelay,869.0,Day of Week,November,Carrier
+11,,Sunday,139,LateAircraftDelay,1680.0,Day of Week,November,Late aircraft
+11,,Sunday,139,NASDelay,537.0,Day of Week,November,NAS
+11,,Sunday,139,WeatherDelay,340.0,Day of Week,November,Weather
+11,,Thursday,81,CarrierDelay,56.0,Day of Week,November,Carrier
+11,,Thursday,81,LateAircraftDelay,316.0,Day of Week,November,Late aircraft
+11,,Thursday,81,NASDelay,268.0,Day of Week,November,NAS
+11,,Thursday,81,WeatherDelay,233.0,Day of Week,November,Weather
+11,,Tuesday,94,CarrierDelay,370.0,Day of Week,November,Carrier
+11,,Tuesday,94,LateAircraftDelay,445.0,Day of Week,November,Late aircraft
+11,,Tuesday,94,NASDelay,315.0,Day of Week,November,NAS
+11,,Tuesday,94,WeatherDelay,1.0,Day of Week,November,Weather
+11,,Wednesday,91,CarrierDelay,680.0,Day of Week,November,Carrier
+11,,Wednesday,91,LateAircraftDelay,67.0,Day of Week,November,Late aircraft
+11,,Wednesday,91,NASDelay,109.0,Day of Week,November,NAS
+11,,Wednesday,91,WeatherDelay,0.0,Day of Week,November,Weather
+12,,Friday,68,CarrierDelay,832.0,Day of Week,December,Carrier
+12,,Friday,68,LateAircraftDelay,225.0,Day of Week,December,Late aircraft
+12,,Friday,68,NASDelay,421.0,Day of Week,December,NAS
+12,,Friday,68,WeatherDelay,0.0,Day of Week,December,Weather
+12,,Monday,75,CarrierDelay,242.0,Day of Week,December,Carrier
+12,,Monday,75,LateAircraftDelay,701.0,Day of Week,December,Late aircraft
+12,,Monday,75,NASDelay,333.0,Day of Week,December,NAS
+12,,Monday,75,WeatherDelay,916.0,Day of Week,December,Weather
+12,,Saturday,54,CarrierDelay,225.0,Day of Week,December,Carrier
+12,,Saturday,54,LateAircraftDelay,189.0,Day of Week,December,Late aircraft
+12,,Saturday,54,NASDelay,44.0,Day of Week,December,NAS
+12,,Saturday,54,WeatherDelay,0.0,Day of Week,December,Weather
+12,,Sunday,82,CarrierDelay,567.0,Day of Week,December,Carrier
+12,,Sunday,82,LateAircraftDelay,991.0,Day of Week,December,Late aircraft
+12,,Sunday,82,NASDelay,539.0,Day of Week,December,NAS
+12,,Sunday,82,WeatherDelay,81.0,Day of Week,December,Weather
+12,,Thursday,52,CarrierDelay,118.0,Day of Week,December,Carrier
+12,,Thursday,52,LateAircraftDelay,118.0,Day of Week,December,Late aircraft
+12,,Thursday,52,NASDelay,87.0,Day of Week,December,NAS
+12,,Thursday,52,WeatherDelay,0.0,Day of Week,December,Weather
+12,,Tuesday,57,CarrierDelay,1032.0,Day of Week,December,Carrier
+12,,Tuesday,57,LateAircraftDelay,609.0,Day of Week,December,Late aircraft
+12,,Tuesday,57,NASDelay,169.0,Day of Week,December,NAS
+12,,Tuesday,57,WeatherDelay,0.0,Day of Week,December,Weather
+12,,Wednesday,74,CarrierDelay,424.0,Day of Week,December,Carrier
+12,,Wednesday,74,LateAircraftDelay,346.0,Day of Week,December,Late aircraft
+12,,Wednesday,74,NASDelay,177.0,Day of Week,December,NAS
+12,,Wednesday,74,WeatherDelay,134.0,Day of Week,December,Weather

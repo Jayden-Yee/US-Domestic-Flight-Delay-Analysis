@@ -1,0 +1,67 @@
+---
+title: "Finding 4: Carrier and late-aircraft delays account for most delay-cause minutes, while the monthly leader varies"
+---
+
+<!-- TODO: Copy and Paste this template for other findings -->
+The previous chapter found that arrival delays do not vary significantly across states, while regional airlines and low-cost carriers account for a large share of delays in many states. However, understanding where delays occur does not fully explain which factors contribute the most to recorded delay minutes. Arrival delays can have several recorded causes, and their relative contributions may change over the year. This chapter extends that investigation by asking the following question:
+
+> **How does the share of recorded delay-cause minutes from each cause vary across the sampled months?**
+
+The following charts compare four delay causes across March-June and September-December 2025, using flights with arrival delays of at least 15 minutes.
+
+
+<div id="chart1"></div>
+*Figure 1: Across the sampled months of March to June and September to December, carrier and late aircraft delays account for roughly 65-80% of recorded delay-cause minutes. Weather’s share is more prominent toward the end of the year, reaching 11.9% in December. (n = 865 of 4,000 flights with arrival delays of at least 15 minutes; SecurityDelay excluded due to only one non-zero observation.)*
+
+Carrier and late-aircraft delays dominate the recorded delay-cause minutes across all sampled months, making them the largest contributors overall. NAS delays account for roughly 16-27%, while weather’s share is relatively small in most sampled months but rises to 10.5% in November and 11.9% in December. For travellers, the main takeaway is that operational factors associated with airlines and late aircraft rotations account for a substantially larger portion of recorded delay minutes among the sampled flights arriving at least 15 minutes late.
+
+
+<div id="chart2"></div>
+*Figure 2: The largest monthly shares vary by delay cause. Carrier delays peak in May (43.5%), late aircraft delays in April (49.6%), NAS delays in September (27.0%), and weather delays in December (11.9%). (n = 865 of 4,000 flights with arrival delays of at least 15 minutes; SecurityDelay excluded due to only one non-zero observation.)*
+
+The cause with the largest monthly share varies. Late-aircraft delays lead in five of the eight sampled months, while carrier delays lead in the other three. NAS and weather delays do not have the largest share in any sampled month. The highest individual monthly share is late aircraft delays in April (49.6%), followed by carrier delays in May (43.5%). The highlighted points identify each month’s largest share. Unlike the stacked bars, the dot plot places every cause on a common horizontal scale, making the exact shares easier to compare directly. Overall, carrier and late aircraft delays account for most recorded delay-cause minutes in both sampled seasons.
+
+## Delay-cause contributions by day of the month and day of the week
+The chapter charts establish that carrier and late aircraft delays account for most recorded delay-cause minutes, although their relative contributions vary across months. To extend these findings, the following dashboard bridges to the **Time and Season** lens (Chapter 1) by exploring how the contributions and relative rankings of different delay causes vary across individual days and weekdays within the sampled seasons, using temporal attributes such as DayofMonth and DayofWeek.
+
+<div id="dashboard"></div>
+
+### Significance
+While the chapter charts show which causes account for the largest shares of recorded delay-cause minutes across sampled months, they do not show how their average contributions vary within a month or across weekdays. The dashboard adds that temporal detail by comparing average recorded cause-attributed minutes per sampled flight across individual days and weekdays, allowing readers to inspect patterns and changes in the causes’ relative rankings at the daily level. 
+
+Readers can also select and combine multiple months to compare the sampled Spring period (March–June) against the sampled Autumn period (September–December), or investigate particular combinations of months within each season. By switching between DayofMonth and DayofWeek views, readers can explore whether the relative contributions of different delay causes change throughout these seasonal periods. Selected months are pooled together in each view.
+
+<!-- adding intepretation here but commented out -->
+
+<!-- When comparing Spring and Autumn, carrier delays tend to have higher average recorded minutes per sampled flight on weekdays, while late-aircraft delays appear more prominent on Sundays. Weather and NAS delays show less consistent daily patterns, although their relative rankings occasionally increase on specific days. -->
+
+ 
+### How to use the dashboard
+The dashboard opens with April, May, October, and November selected.
+
+1. **Click a month to select it, shift-click to add or remove months.** The heatmap and rank chart update together. The selected months are pooled in the charts.
+2. Use the **Group by** control to switch between day of the month and day of the week.
+3. **Hover** over a heatmap cell or rank-chart mark to see its recorded minutes, average minutes per sampled flight, and sample count or rank.
+
+The heatmap shows average recorded cause-attributed minutes per sampled flight. Grey cells indicate days with no sampled observations, while faded cells have fewer than five sampled flights. The rank chart orders the causes by average recorded cause-attributed minutes for each day grouping. It shows relative rank, not total delay minutes or share of all recorded cause minutes.
+
+```{ojs}
+//| echo: false
+//| output: false
+martiniEmbed = require("vega-embed@6.24.0")
+martiniBarSpec = FileAttachment("charts/chapter4_chart1.json").json()
+martiniDotSpec = FileAttachment("charts/chapter4_chart2.json").json()
+martiniDashboardSpec = FileAttachment("charts/chapter4_dashboard.json").json()
+martiniBar = martiniEmbed(document.querySelector("#chart1"), martiniBarSpec, {renderer: "svg", actions: false})
+martiniDot = martiniEmbed(document.querySelector("#chart2"), martiniDotSpec, {renderer: "svg", actions: false})
+martiniDashboard = martiniEmbed(document.querySelector("#dashboard"), martiniDashboardSpec, {renderer: "svg", actions: false})
+```
+
+
+## Takeaway
+
+Overall, this chapter finds that carrier and late-aircraft delays account for approximately 65–80% of recorded delay-cause minutes across the sampled months, although the leading cause varies between the two categories. The dashboard further reveals that their average contributions vary across individual days and weekdays. Weather delays also become more prominent toward the end of the year, reaching 11.9% in December, but remain a smaller contributor overall.
+
+These findings add another dimension to the Time and Season chapter, which identified that extreme departure delay days occur more frequently throughout Autumn, particularly in late Autumn. While that chapter highlights when extreme departure delays occur, our findings show that more frequent disruptions during Autumn do not necessarily mean weather becomes the dominant contributor to recorded delay-cause minutes. Carrier and late-aircraft delays remain the largest contributors even in Autumn, suggesting that understanding seasonal disruptions requires examining both when delays occur and which recorded factors contribute to their duration.
+
+[Back to Finding 3](finding-03.qmd) · [Back to Finding 1](finding-01.qmd) · [Conclusion](conclusion.qmd) 

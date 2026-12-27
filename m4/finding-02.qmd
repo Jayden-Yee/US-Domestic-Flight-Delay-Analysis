@@ -1,0 +1,143 @@
+---
+title: "Finding 2: Longer delays occur more frequently in short-medium distance flights"
+format:
+  closeread-html:
+    theme: [cosmo]
+    css: scrolly-layout.css
+    toc: false
+    cr-style:
+      section-background-color: "#FFFFFF"
+      narrative-background-color-sidebar: "#FFFFFF"
+      narrative-text-color-sidebar: "#000000"
+      narrative-background-color-overlay: "#FFFFFF"
+      narrative-text-color-overlay: "#000000"
+      narrative-font-size: 26px
+---
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 1. DATA FILE ATTACHMENTS
+// Point each specN at the Altair-exported JSON for that chart.
+// Add/remove lines here to match however many interactive charts you have.
+// ============================================================================
+spec1 = FileAttachment("charts/chapter2_chart1.json").json()
+spec2 = FileAttachment("charts/chapter2_dashboard.json").json()
+
+vegaEmbed = require("vega-embed@6.24.0")
+
+// ============================================================================
+// 2. CHART RENDERERS
+// These blocks wait for Closeread to generate the target DOM nodes before
+// binding a Vega view to them. Copy/paste this block per chart, renaming
+// #chartN, specN, and the returned variable to match.
+// ============================================================================
+chart1 = {
+  let el;
+  while (!(el = document.querySelector("#chart1"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec1, { renderer: "svg", actions: false });
+  return result.view;
+}
+
+chart2 = {
+  let el;
+  while (!(el = document.querySelector("#chart2"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec2, { renderer: "svg", actions: false });
+  return result.view;
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 3. SCROLLYTELLING INTERACTION LOGIC (REACTIVE SIGNALS)
+// Maps narrative step indices (crTriggerIndex) to your Vega parameters.
+// crTriggerIndex is 0-based across the document, so log it with
+// console.log(crTriggerIndex) while scrolling to confirm the numbers below
+// actually correspond to the steps you think they do.
+//
+// Pattern for a MULTI-SELECT array param (e.g. highlighting categories):
+//   await chartN.signal("paramName", ["Alpha", "Beta"]).runAsync();
+//   -> Altair condition must use indexof(paramName, datum.Field) !== -1
+//
+// Pattern for a SCALAR param (e.g. a numeric threshold):
+//   await chartN.signal("paramName", 6.0).runAsync();
+//   -> Altair condition can use datum.Field >= paramName directly
+// ============================================================================
+updateChartSignals = {
+  const step = crTriggerIndex;
+
+  // --- Section 1 interaction logic (chart1) ---
+  // TODO: replace step numbers to match where these moments land in your
+  // finished narrative copy below.
+  if (chart1 && typeof chart1.signal === 'function') {
+    if (step === 0) {
+      // naive / all-categories starting view
+      await chart1.signal("Delay", 0).runAsync();
+    } else if (step === 1) {
+      await chart1.signal("Delay", 30).runAsync();
+    } else {
+      await chart1.signal("Delay", 60).runAsync();
+    }
+  }
+}
+```
+
+The previous chapter dove into the temporal side of flight delays, finding that there are peaks in flight delays attributed to seasonal changes. To further explore the factors that contribute to flight delays, this chapter extends that investigation by asking the following question:
+
+> **How does the length of flights affect delays?**
+
+Scroll through the charts below. The line on the map shows a route coloured by its mean delay alongside a distribution of the routes by their mean distance.
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 1
+  Narrative arc: naive impression -> real pattern revealed -> zoom into detail
+  Each paragraph below = one scroll step. Keep them short (2-4 sentences).
+  The [@cr-plot1] tag ties a paragraph to the sticky chart; add {scale-by=...
+  pan-to="X%,Y%"} if you want that step to also pan/zoom the chart.
+  ============================================================================
+-->
+
+:::{.cr-section}
+**Every Route.** Each line is a route between two airports, coloured by its average delay, and the bars count routes by distance. Note the distribution of the bar chart, most routes in the data are short. Currently, long routes (> 1,400 miles) make up about **15%** of the total. Keep that share in mind as we raise the cutoff.[@cr-plot1]
+
+**30-minute cutoff.** Keeping only routes that have 30+ minutes of mean delay, long routes make up about **12%** of the total. That's a drop of **3%** from the unfiltered data, so shorter to medium distance flights make up a slightly larger share of delayed routes.[@cr-plot1]
+
+**60-minute cutoff.** Focusing strictly on routes averaging 60+ minutes of delay isolates the outliers. Our pattern prevails, having long routes make up about **7%** of the distribution. The long route share has shrunk at each step (15%, 12%, 7%), suggesting shorter routes are more likely to have longer delays.[@cr-plot1]
+
+:::{#cr-plot1}
+<div id="chart1"></div>
+:::
+:::
+
+## A combination of distance, location, and airlines
+
+We just explored how flight distance affects flight delays in the US and found the association of distance and delays. For frequent flyers, they may also be interested in the combination of flight distances and location. This chapter bridges to the lens of **Location and Airline** (Chapter 3), allowing us to dive deeper on the factors of delays. The dashboard shows the relationship between flight distance and mean delays while showing how it varies between different flight origins. 
+
+<div id="chart2"></div>
+
+### Significance
+
+The dashboard extends upon the scrollytelling section and previews the attributes the next chapter explores. While the main scrolling section shows how the set of delayed routes changes as the delay cutoff is raised, it involves all the routes together. The dashboard adds detail on **where routes depart from**, **which airline operates them**, and **which direction they travel**. Readers can check whether patterns seen across all routes still hold for a particular airport or airline.
+
+Viewers can set the delay cutoff, click an origin airport on the map to see the distance and direction of its routes, and drag across the bar chart to focus on a range of distances. The charts are updated with these selections, showing how the airlines flying those routes compare and if our pattern holds across different filters.
+
+### How to use the dashboard
+1. **Select a cutoff for mean delay in minutes**. Adjust the slider to see mean delays at or higher than the slider value. To explore all the routes, set the slider to 0.
+2. **Click a point on the map**. The map displays the distance of routes alongside points at flight origins. Clicking a point will show you the distance of routes from that origin, how delayed those routes are, and how airlines that fly out from that origin perform.
+3. **Select a horizontal range on the bar chart**. The bar chart shows the relationship between mean delay and distance, giving insight into the average delay by each binned distance. Dragging the cursor to make a horizontal selection interval filters the airlines that fly those distances, therefore allowing you to see the specific airlines flying that distance and the general trend of how they perform.
+
+## Takeaway
+Last chapter found that delays happen more often in autumn than in spring, especially in late autumn. Its dashboard showed how delay patterns vary across time while highly delayed days still cluster in shorter-medium daily distances. This chapter zooms in from daily averages to routes, it carries the pattern that longer delays occur more frequently on shorter distance flights. Distance is associated with delays, but it's only part of the story. Where a flight departs or arrives and which airline flies it also seem to matter, which is what the next section explores.
+
+[Return to Finding 1](finding-01.qmd) · [Continue to Finding 3](finding-03.qmd)

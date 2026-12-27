@@ -1,0 +1,44 @@
+---
+title: Finding 1 (Martini)
+jupyter:
+  jupytext:
+    text_representation:
+      extension: .qmd
+      format_name: quarto
+      format_version: '1.0'
+      jupytext_version: 1.19.5
+  kernelspec:
+    display_name: Python [conda env:320_student_env] *
+    language: python
+    name: conda-env-320_student_env-py
+---
+
+<!-- TODO: Copy and Paste this template for other findings -->
+
+
+
+
+<div id="chart1"></div>
+*Figure 1: TODO: Update the figure caption accordingly*
+
+ TODO: Explain the significance of the plot
+
+
+## Dashboard title 
+<div id="chart2"></div>
+
+TODO: Explain the significance of the dashboard
+ 
+TODO: Explain the instructions of the dashboard
+
+```{ojs}
+//| echo: false
+//| output: false
+martiniEmbed = require("vega-embed@6.24.0")
+martiniBarSpec = FileAttachment("charts/martini/placeholder_chart.json").json()
+martiniScatterSpec = FileAttachment("charts/martini/scatter_placeholder.json").json()
+martiniBar = martiniEmbed(document.querySelector("#chart1"), martiniBarSpec, {renderer: "svg", actions: false})
+martiniScatter = martiniEmbed(document.querySelector("#chart2"), martiniScatterSpec, {renderer: "svg", actions: false})
+```
+
+[Continue to Finding 2 (Scrollytelling)](finding-02-scrolly.qmd)

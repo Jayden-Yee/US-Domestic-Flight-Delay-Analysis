@@ -1,0 +1,108 @@
+---
+title: "Introduction"
+---
+
+Flight delay risks are well-known for the busy summer and disruptive winter seasons, but what about periods of more moderate weather and airline operations? This project explores: **“What are the driving factors affecting US domestic flight delays during the shoulder seasons (Spring and Autumn)?”** 
+
+Our intended audience is frequent business travellers who fly year-round. These travellers may have limited awareness of shoulder season delay risks, as their workplaces mainly book their flights. By discovering these potential factors, we aim to help travellers better anticipate unexpected disruptions during the shoulder seasons. Our findings would provide these travellers with an idea of possible delays they may encounter and empower those who want to take a more active role in their travel planning.
+
+At first glance, the data appears to suggest that delays may be more common and last longer during the summer and winter seasons compared to the more moderate spring and autumn seasons. However, looking only at the overall delay frequency does not reveal what factors contribute to these disruptions or whether certain operational factors have a greater influence than others. This raises the question, what is actually driving delays during periods outside the peak summer and winter travel seasons?
+
+Using the US Bureau of Transportation Statistics (BTS) On-Time Performance 2025 dataset, we explore how seasonal effects, distance, location, airline, and delay types combine together to uncover the driving factors affecting US domestic flight delays across two shoulder season periods (March 20-June 20 and September 22-December 21). Our structure begins with key findings supported by visualizations before opening up into an interactive dashboard where users can explore the lenses further.
+
+## The Dataset
+
+This data comes from the United States Bureau of Transportation Statistics (BTS), part of the US Department of Transportation (DOT). The data was collected to analyze air carrier on-time performance, tracking each US domestic flight’s scheduled and actual flight times, delays, cancellations and diversions. The data was collected by BTS every year since 1987. However, for this dataset specifically, which was sourced from Kaggle, there is only on-time performance data for every reported US domestic flight for 2025. In addition, we further randomly sampled 4000 flights for the astronomical spring (March 20 to June 20) and autumn (September 22 to December 21) seasons, totalling 184 days of data.
+
+The following are 3 key attributes that this analysis relies on:
+
+**Season:** Indicates the season the flight occurred during, matters as our story is centered around exploring when flight delays occur.
+
+**DepDelay:** Measures departure delays in minutes, this matters as our story is centered around exploring flight delays.
+
+**ArrDelayMinutes:** Measures arrival delay in minutes, and zeroes out any negative values. This matters as our story is centered around exploring flight delays.
+
+## Dataset Information
+
+**Dataset:** US Flight Delays 2025 (BTS On-Time Performance)
+
+**Source:** US Department of Transportation Bureau of Transportation Statistics
+
+**URL:** <https://www.kaggle.com/datasets/a7madmostafa/us-flight-delays-2025-bts-on-time-performance>
+
+**License:**  CC0: Public Domain
+
+**Date Accessed:** Oct 1 2026
+
+**Time Period:** March 20 - June 20 and September 22 - December 21, 2025
+
+| Attribute Name | Attribute Type | Data Semantics | Cardinality |
+| :--- | :--- | :--- | :---: |
+| Year | Ordinal | The year of the scheduled flight | 1 |
+| Quarter | Ordinal | The quarter of the scheduled flight | 4 |
+| Month | Ordinal | The month of the scheduled flight | 8 |
+| DayofMonth | Ordinal | The day of the month of the scheduled flight | 31 |
+| DayofWeek | Ordinal | The day of the week of the scheduled flight | 7 |
+| Season | Nominal | The astronomical season of the scheduled flight (Spring = Mar 20 to Jun 20, Autumn = Sep 22 to Dec 21) | 2 |
+| FlightDate | Temporal | The date (YYYY-MM-DD) of the scheduled flight | [2025-03-20, 2025-12-21], 1-day steps within two windows (Mar 20 - Jun 20 and Sep 22 - Dec 21), 184 distinct dates |
+| Reporting_Airline | Nominal | The 2-character IATA code for each reporting airline | 14 |
+| Flight_Number_Reporting_Airline | Nominal | The associated flight number for each flight as reported by the carrier | 2829 |
+| Origin | Nominal | 3-letter IATA code for the departure airport of the flight | 247 |
+| OriginCityName | Nominal | City and 2-letter state abbreviation of the departure for the flight (City, State) | 241 |
+| OriginState | Nominal | 2-letter abbreviation for the departure state | 52 |
+| Dest | Nominal | 3-letter IATA code for the destination airport of the flight | 242 |
+| DestCityName | Nominal | City and 2-letter state abbreviation of the destination for the flight (City, State) | 237 |
+| DestState | Nominal | 2-letter abbreviation for the destination state | 52 |
+| CRSDepTime | Temporal | Scheduled departure time for the flight in local 24-hour clock | [15, 2359], 1-minute steps |
+| DepTime | Temporal | Actual departure time of the flight in local 24-hour clock, measured from gate pushback | [1, 2358], 1-minute steps |
+| DepDelay | Quantitative (Interval) | Departure delay in minutes, negative for early departures | [-30, 1104] minutes, discrete |
+| DepDelayMinutes | Quantitative (Ratio) | Departure delay in minutes, with negative values zeroed out | [0, 1104] minutes, discrete |
+| DepDel15 | Nominal | If departure from the gate was delayed by 15 minutes or more (1 if delayed, 0 otherwise) | 2 |
+| TaxiOut | Quantitative (Ratio) | Minutes spent from leaving gate to taking off | [2, 132] minutes, discrete |
+| WheelsOff | Temporal | The actual time the aircraft left the runway in local 24-hour clock | [1, 2400], 1-minute steps |
+| WheelsOn | Temporal | The actual time the aircraft touched down in local 24-hour clock | [1, 2400], 1-minute steps |
+| TaxiIn | Quantitative (Ratio) | Minutes spent from landing to arriving at gate | [1, 95] minutes, discrete |
+| CRSArrTime | Temporal | Scheduled arrival time in the local 24-hour clock | [5, 2359], 1-minute steps |
+| ArrTime | Temporal | Actual arrival time at the gate in local 24-hour clock | [1, 2400], 1-minute steps |
+| ArrDelay | Quantitative (Interval) | Arrival delay in minutes. Negative values indicate the flight arrived early | [-65, 1101] minutes, discrete |
+| ArrDelayMinutes | Quantitative (Ratio) | Arrival delay in minutes. Negative delays are converted to 0 | [0, 1101] minutes, discrete |
+| ArrDel15 | Nominal | If flight arrived at the gate 15 or more minutes late (1 if true, 0 otherwise) | 2 |
+| Cancelled | Nominal | Flag indicating whether a flight was cancelled (1 if cancelled, 0 otherwise) | 2 |
+| CancellationCode | Nominal | 1-letter code that indicates why a flight was cancelled | 3 |
+| Diverted | Nominal | Flag indicating whether the flight was diverted to another airport (1 if diverted, 0 otherwise) | 2 |
+| CRSElapsedTime | Quantitative (Ratio) | Scheduled total duration of flight in minutes from leaving departure gate to arriving at destination gate | [35, 656] minutes, discrete |
+| ActualElapsedTime | Quantitative (Ratio) | Actual total duration of flight in minutes from leaving departure gate to arriving at destination gate | [26, 624] minutes, discrete |
+| AirTime | Quantitative (Ratio) | Minutes spent in the air, from taking off (wheels off) to touching down (wheels on) | [17, 596] minutes, discrete |
+| Distance | Quantitative (Ratio) | Total flight distance (miles) | [67, 4983] miles, discrete |
+| CarrierDelay | Quantitative (Ratio) | Delay minutes attributed to the carrier, such as late crew or maintenance | [0, 1101] minutes, discrete |
+| WeatherDelay | Quantitative (Ratio) | Delay minutes attributed to weather conditions | [0, 891] minutes, discrete |
+| NASDelay | Quantitative (Ratio) | Delay minutes attributed to the National Airspace System, such as traffic volume or air traffic control | [0, 269] minutes, discrete |
+| SecurityDelay | Quantitative (Ratio) | Delay minutes attributed to security events | [0, 47] minutes, discrete |
+| LateAircraftDelay | Quantitative (Ratio) | Delay minutes attributed to a late-arriving inbound aircraft | [0, 384] minutes, discrete |
+
+
+## Impact and Utility
+
+The main benefactors from this analysis are frequent travellers who fly domestically within the U.S. As they fly often, regardless of season, this information will help them make informed decisions while planning trips.
+
+To guide the reader down the stem of the Martini structure, this story addresses the following questions before opening up to free exploration:
+
+### How does departure delay change over time across the shoulder seasons, and how do the frequency and timing of extreme delays compare between them?
+
+While year-round US domestic travelers often rely on Spring and Autumn shoulder seasons to avoid peak summer holidays and holiday congestion, severe flight disruptions still emerge within these off-peak windows. Chapter 1 explores daily average departure delays across both seasons, revealing how departure delay changes over time across each season and how often and when each season breaches the top 5% delay threshold.
+
+### How does the length of flights affect delays?
+Before exploring the data individually, this chart walks through the question of how the distance of flight affects delays. As we scroll through different delay cutoffs, the chart reveals what length of flights are more prone to have a longer delay.
+
+### How does the arrival state of a flight and airline type affect arrival delay times? 
+As flights are operated across the US by various types of airlines with fundamentally different operating principles, these factors can all play a part in the arrival delay of a flight. The chart in this section reveals the associations between a state and its arrival delays, as well as the shares of delays attributed to each type of airline in a state.
+
+### How does the share of recorded delay-cause minutes from each cause vary across the sampled months? 
+Arrival delays can have several recorded causes, and their relative contributions may change over the year. The charts in this chapter compare the shares of the four delay causes across March-June and September-December 2025, using flights with arrival delays of at least 15 minutes.
+
+## Read the findings
+
+- [Finding 1](finding-01.qmd): Extreme Departure Delay Days Concentrate in Mid-Spring but Occur Twice as Often Throughout Autumn, Spiking in Late Autumn
+- [Finding 2](finding-02.qmd): Longer Delays Occur more Frequently in Short-Medium Distance Flights
+- [Finding 3](finding-03.qmd): Arrival delays among states tend to not vary significantly, with Regional Airlines and Low Cost Carriers making up the majority of delays per state
+- [Finding 4](finding-04.qmd): Carrier and late-aircraft delays account for most delay-cause minutes, while the monthly leader varies
